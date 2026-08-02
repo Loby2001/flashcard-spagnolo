@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+<title>Azulejo — Vocabolario Spagnolo</title>
+
+<!-- iOS home-screen app behavior -->
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Azulejo">
+<meta name="theme-color" content="#12182B">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAG7klEQVR4nO3dP45URxDH8VqHhMgBATcg8AWcEXIAMh/AEgkSEkdAQnKC5AM48z18AeeEDokdOyh5NMy8ftN/qrt+Vf37RrBi3/Tr+jA7M7s77+n5i1fC2FE/eC+A4UYcrBhxsGLEwYoRBytGHKwYcbBixMGKEQcrRhysGHGwYslx/P37j95LCNxT6zfePn3+cv3Xjx/ema7HsouMn3795rsSx0bm1XbPcXNLhx8B6fo+Y9v7j8F5NeAoHRfQx72GDX2Mz6sWx/kRoXyUHGzlw2Re2R6QngvYysd4qXDUzJ4+6suDo37q9FFZEhyt86aPmmpxnD8/9n21o2/SuX2YzKvhnqN0xIgyxj8Xv/F5tX1ZuT9uXBlWR0BucF7NL5/jZDjXnV9fPynqA1Lb//G57z+6C4ljxizp4754OOZNkT5uCoZj9vzo47pIONZMjj4uhcGxcmb0ocXAsX5a9CEhcHjNiT7QcfhOaHMf0DgQZoOwBq9wceBMBWcliwPFgTYPtPWsCREH5iQwVzU1OBzIM0Be24ywcODvPv4KDQPCEWXfo6xzPBQcsXY81mq7g8ARca8jrrk1fxxxdznuyitzxhF9f6Ov/zxPHDl2NsdZHOaGI9OeZjqX63xw5NvNfGckLjhS7qNkPK/VOPLt4HXJzm4pjmR7d1imc1yHI9OunZfmTBfhSLNfleU43xU4cuxUawnOejqOBHvUXfRzn4sj+u6MF3oHJuIIvS+Gxd2HWTji7siMgu7GFBxB92JqEffEHkfEXVhTuJ0xxhHu/BcXa38sccQ6c68C7ZIZjkDn7F6UvbLBEeVscQqxYwY4QpwnYPj7NooD/wyRA9+9IRzg5xYi5D3sx4F8VrGC3clOHLDnEzTM/ezBgXkm0QPc1WYcgOdg2LOf/3C8dbS9bcOBtnrbVAZ9XGrAAbVu865N0IdWiwNnxTO610AfUokDZK2TKjmgjyocia9ydS7A0cebr69fvn/rdeta7ZeVlD5qZu/i483X1/oHXx8ND0iT+aif+mIfFxmao4+2p7JpfLTOe5mPGxmal4/mF8ES+Oib9AIfhzI0Fx89L5+H9jEy46k+TmRo6310fuMtqI/x6U7y8VCGtthH/7fsw/mwmqu5j0oZ2kofQz/sE8iH7UQNj9YkQ1vmY/THBEP4mPG1wOSYHTK0NT4MfsAY3Me8R5GDR+6WoS3wYfOrCbA+Zj//7D7+oAxttg+zX2oC9LHmlauOWzGRoU31YfnrkFA+Vr7m3XRbhjK0eT6Mf5EaxMf675ZV3qK5DG2SD/u3YHD34fV99oe3O0mGNsPHlDdv8fXx71+/AN7uVBmauY9Zb/u0mw93GZqtj4lvGLePDxAZmqGPuW81uYMPKBmalY/pb1Kb2wegDM3Ex4q3t87qA1aGNu5j0Rvj5/MBLkMb9LHukhqZfISQoY34WHoxnhw+AsnQun2svoxXdB/hZGh9PhwuABjXR1AZWocPn0uHRvQRWobW6sPtosOxfCSQoTX58LxceRQfaWRo9T48cUgEH8lkaJU+nHEIto+UMrQaH/44BNVHYhki8s9vfz78NxA4BM8HZQgODkHyQRkaEA7B8EEZl56ev3g1byl9IbxX2mFbyRC0ew7N/efXD9tNhmDiEDwfG8oQWByC5GNPGYKMQzB8bCtDwHGIt4+dZQg+DvHzsbkMCYFDPHxQhkTBIWt9UIYWBoes8kEZlyLhkPk+KOO6YDhkpg/KuCkeDpnjgzLuC4lDrH1QxmFRcYidD8ooFRiHWPigjJNi45AxH5RxXngc0uuDMh6WAYe0+6CMmpLgkBYflFFZHhxS54My6kuFQx75oIymsuGQsg/KaC0hDjnyQRkd5cQh3/ugjL7S4pD/fVBGd5lxiPfPJ4/nKEPS4xDv/R3JfeX5cQjALneEsOYtcAjGXtcHstpdcAjMjj8MZ50b4RCkfS8FtcK9cAjY7t+EtrbtcAjeDDTAVe2IQ/AmgbYebVMcgjQPnJXctC8OwZgKwhpKbY1DvGeDLEOIQ/wmBC5DiENbPyd8GUIcl1ZOK4QMIY7r1swsigwhjptmTy6QDCGO++bNL5YMIY7DZkwxnAwhjlK2s4woQzqumvDp85frv3788M50PVgNXgte85UxMq+2e46bWzr8SKbG5wol4/AjJzXgKB2XPmZ87njj86rFcX5E+rD6LKtM5sUHpFW1TjroI9CbiKO2+nnnkCHE0VTN1NPIEOJo7Xz2mWRIPY7z58e5X+24qSQASobJvBruOUpH3EqGdu8ASoY2Pq+2Lyv3x91QhnatAVCGNjgvxIsOB+rl+7ewMsYjDlaMz1ZYMeJgxYiDFSMOVow4WDHiYMWIgxUjDlaMOFgx4mDF/gNRaR9Nwbq2BgAAAABJRU5ErkJggg==">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --ink:#12182B;
+    --ink-soft:#1B2340;
+    --ink-softer:#232C4C;
+    --paper:#EDEAE1;
+    --paper-dim:#D9D5C7;
+    --gold:#E3AE3F;
+    --gold-dim:#B78A2E;
+    --teal:#2E8A82;
+    --teal-dim:#226E67;
+    --brick:#B8503B;
+    --text:#F4EFE2;
+    --text-muted:#9AA3BE;
+    --grout:#3A4568;
+    --safe-top: env(safe-area-inset-top, 0px);
+    --safe-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  *{box-sizing:border-box; -webkit-tap-highlight-color: transparent;}
+  html,body{
+    height:100%; margin:0; overscroll-behavior:none;
+    background:var(--ink); color:var(--text);
+    font-family:'Inter', -apple-system, sans-serif;
+  }
+  body{
+    display:flex; flex-direction:column;
+    padding-top: calc(var(--safe-top) + 10px);
+    padding-bottom: calc(var(--safe-bottom) + 10px);
+    min-height:100vh;
+    background:
+      radial-gradient(circle at 15% 8%, rgba(227,174,63,0.08), transparent 40%),
+      radial-gradient(circle at 85% 92%, rgba(46,138,130,0.10), transparent 45%),
+      var(--ink);
+  }
+
+  .eyebrow{
+    font-family:'JetBrains Mono', monospace;
+    font-size:0.62rem; letter-spacing:0.14em; text-transform:uppercase;
+    color:var(--text-muted);
+  }
+
+  /* ---------- Top bar ---------- */
+  .topbar{
+    display:flex; align-items:center; justify-content:space-between;
+    padding: 4px 16px 8px;
+    gap:10px;
+  }
+  .mode-toggle{
+    display:flex; background:var(--ink-soft); border-radius:999px;
+    padding:4px; gap:4px; border:1px solid var(--grout);
+  }
+  .mode-toggle button{
+    border:none; background:transparent; color:var(--text-muted);
+    font-family:'Inter'; font-weight:600; font-size:0.78rem;
+    padding:7px 12px; border-radius:999px; cursor:pointer;
+    transition:all .25s ease; letter-spacing:0.02em;
+  }
+  .mode-toggle button.active{
+    background:linear-gradient(135deg, var(--gold), var(--gold-dim));
+    color:#1B1206;
+  }
+  .mode-toggle button[data-mode="it-es"].active{
+    background:linear-gradient(135deg, var(--teal), var(--teal-dim));
+    color:#08211E;
+  }
+  .menu-btn{
+    width:38px; height:38px; border-radius:12px; border:1px solid var(--grout);
+    background:var(--ink-soft); color:var(--text); font-size:1.1rem;
+    display:flex; align-items:center; justify-content:center; cursor:pointer;
+  }
+
+  /* ---------- Progress ---------- */
+  .progress-wrap{ padding: 0 16px 6px; }
+  .progress-track{
+    height:4px; border-radius:4px; background:var(--ink-soft); overflow:hidden;
+  }
+  .progress-fill{
+    height:100%; width:0%;
+    background:linear-gradient(90deg, var(--teal), var(--gold));
+    transition:width .35s ease;
+  }
+  .progress-meta{
+    display:flex; justify-content:space-between; margin-top:6px;
+    font-family:'JetBrains Mono', monospace; font-size:0.68rem; color:var(--text-muted);
+  }
+
+  /* ---------- Card stage ---------- */
+  .stage{
+    flex:1; display:flex; align-items:center; justify-content:center;
+    padding: 8px 20px; perspective:1400px;
+  }
+  .card{
+    width:100%; max-width:420px; aspect-ratio: 3/4; max-height:62vh;
+    position:relative; transform-style:preserve-3d;
+    transition:transform .55s cubic-bezier(.4,.2,.2,1);
+    cursor:pointer;
+  }
+  .card.flipped{ transform:rotateY(180deg); }
+  .card.swipe-left{ transform: translateX(-140%) rotate(-8deg); transition:transform .35s ease-in; }
+  .card.swipe-right{ transform: translateX(140%) rotate(8deg); transition:transform .35s ease-in; }
+  .card.swipe-left.flipped{ transform: translateX(-140%) rotate(-8deg) rotateY(180deg); }
+  .card.swipe-right.flipped{ transform: translateX(140%) rotate(8deg) rotateY(180deg); }
+
+  .face{
+    position:absolute; inset:0; border-radius:22px;
+    backface-visibility:hidden;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    padding:28px 22px;
+    background:var(--paper);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.45), 0 2px 0 rgba(255,255,255,0.06) inset;
+  }
+  .face.back{ transform:rotateY(180deg); }
+
+  /* azulejo tile-border motif — the signature element */
+  .face::before{
+    content:""; position:absolute; inset:10px; border-radius:14px;
+    pointer-events:none;
+    background-image:
+      linear-gradient(var(--tile-color) 2px, transparent 2px),
+      linear-gradient(90deg, var(--tile-color) 2px, transparent 2px);
+    background-size: 18px 18px;
+    background-position: -1px -1px;
+    -webkit-mask-image: linear-gradient(#000,#000), linear-gradient(#000,#000);
+    -webkit-mask-composite: source-over;
+    opacity:0.07;
+  }
+  .face::after{
+    content:""; position:absolute; inset:10px; border-radius:14px;
+    border:2px solid var(--tile-color); opacity:0.35; pointer-events:none;
+  }
+  .face.front{ --tile-color: var(--gold-dim); }
+  .face.back{ --tile-color: var(--teal-dim); }
+
+  .face .corner{
+    position:absolute; width:9px; height:9px; border-radius:50%;
+    background:var(--tile-color); opacity:0.5;
+  }
+  .face .corner.tl{ top:16px; left:16px; }
+  .face .corner.tr{ top:16px; right:16px; }
+  .face .corner.bl{ bottom:16px; left:16px; }
+  .face .corner.br{ bottom:16px; right:16px; }
+
+  .face .lang-tag{
+    font-family:'JetBrains Mono', monospace; font-weight:700; font-size:0.72rem;
+    letter-spacing:0.18em; padding:4px 10px; border-radius:999px;
+    background:var(--tile-color); color:var(--paper);
+    margin-bottom:18px;
+  }
+  .face .word{
+    font-family:'Fraunces', serif; font-weight:650; font-size:clamp(1.6rem, 7vw, 2.7rem);
+    text-align:center; color:var(--ink); line-height:1.15;
+    text-wrap:balance;
+  }
+  .face .hint{
+    margin-top:16px; font-family:'Inter'; font-size:0.78rem;
+    color:#6b7280; letter-spacing:0.02em;
+  }
+
+  /* ---------- Deck nav row ---------- */
+  .decknav{
+    display:flex; align-items:center; justify-content:center; gap:18px;
+    padding: 6px 16px 4px; color:var(--text-muted);
+  }
+  .decknav button{
+    background:none; border:none; color:var(--text); font-size:1.3rem;
+    width:42px; height:42px; border-radius:50%; cursor:pointer;
+    display:flex; align-items:center; justify-content:center;
+  }
+  .decknav button:active{ background:var(--ink-soft); }
+  .decknav .count{
+    font-family:'JetBrains Mono', monospace; font-size:0.82rem; min-width:110px; text-align:center;
+  }
+
+  /* ---------- Action buttons ---------- */
+  .actions{
+    display:flex; gap:12px; padding: 10px 20px 4px;
+  }
+  .actions button{
+    flex:1; border:none; border-radius:16px; padding:15px 10px;
+    font-family:'Inter'; font-weight:700; font-size:0.92rem; letter-spacing:0.01em;
+    display:flex; align-items:center; justify-content:center; gap:8px;
+    cursor:pointer; transition:transform .12s ease;
+  }
+  .actions button:active{ transform:scale(0.96); }
+  .btn-again{
+    background:var(--ink-soft); color:var(--brick);
+    border:1.5px solid rgba(184,80,59,0.45);
+  }
+  .btn-know{
+    background:linear-gradient(135deg, var(--teal), var(--teal-dim));
+    color:#EAFBF7;
+  }
+
+  /* ---------- Utility row ---------- */
+  .utility{
+    display:flex; justify-content:center; gap:22px; padding:14px 20px 6px;
+  }
+  .utility button{
+    background:none; border:none; color:var(--text-muted);
+    font-family:'Inter'; font-size:0.72rem; letter-spacing:0.03em;
+    display:flex; flex-direction:column; align-items:center; gap:4px; cursor:pointer;
+  }
+  .utility button .ic{ font-size:1.15rem; }
+
+  /* ---------- Sheet (browse/settings) ---------- */
+  .sheet-backdrop{
+    position:fixed; inset:0; background:rgba(8,11,20,0.6); backdrop-filter:blur(2px);
+    opacity:0; pointer-events:none; transition:opacity .25s ease; z-index:20;
+  }
+  .sheet-backdrop.open{ opacity:1; pointer-events:auto; }
+  .sheet{
+    position:fixed; left:0; right:0; bottom:0; z-index:21;
+    background:var(--ink-soft); border-radius:22px 22px 0 0;
+    border-top:1px solid var(--grout);
+    padding: 14px 18px calc(18px + var(--safe-bottom));
+    transform:translateY(100%); transition:transform .3s cubic-bezier(.4,.2,.2,1);
+    max-height:78vh; display:flex; flex-direction:column;
+  }
+  .sheet.open{ transform:translateY(0); }
+  .sheet .handle{
+    width:36px; height:4px; border-radius:4px; background:var(--grout);
+    margin:0 auto 14px;
+  }
+  .sheet h3{ margin:0 0 4px; font-family:'Fraunces'; font-weight:600; font-size:1.15rem; }
+  .sheet .sub{ color:var(--text-muted); font-size:0.8rem; margin-bottom:12px; }
+
+  .search-box{
+    width:100%; padding:11px 14px; border-radius:12px; border:1px solid var(--grout);
+    background:var(--ink); color:var(--text); font-family:'Inter'; font-size:0.92rem;
+    margin-bottom:10px;
+  }
+  .search-box::placeholder{ color:var(--text-muted); }
+
+  .filter-row{ display:flex; gap:8px; margin-bottom:10px; flex-wrap:wrap; }
+  .filter-row button{
+    padding:7px 12px; border-radius:999px; border:1px solid var(--grout);
+    background:var(--ink); color:var(--text-muted); font-family:'Inter'; font-size:0.74rem;
+    cursor:pointer;
+  }
+  .filter-row button.active{ background:var(--teal); color:#08211E; border-color:var(--teal); }
+
+  .word-list{ overflow-y:auto; flex:1; -webkit-overflow-scrolling:touch; }
+  .word-row{
+    display:flex; justify-content:space-between; align-items:center;
+    padding:11px 4px; border-bottom:1px solid var(--ink-softer);
+    font-size:0.9rem; cursor:pointer; gap:8px;
+  }
+  .word-row .es{ color:var(--text); font-weight:600; }
+  .word-row .it{ color:var(--text-muted); }
+  .word-row .known-dot{
+    width:7px; height:7px; border-radius:50%; background:var(--teal); margin-right:8px; flex:none;
+  }
+  .word-row .row-main{ display:flex; align-items:center; gap:2px; overflow:hidden; flex:1; }
+  .word-row .es, .word-row .it{ white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .word-row .row-right{ display:flex; align-items:center; gap:8px; flex:none; }
+  .word-row .mine-tag{
+    font-family:'JetBrains Mono', monospace; font-size:0.6rem; letter-spacing:0.06em;
+    color:var(--gold); border:1px solid rgba(227,174,63,0.4); border-radius:6px; padding:1px 5px;
+  }
+  .word-row .del-word{
+    background:none; border:none; color:var(--text-muted); font-size:0.95rem; padding:4px; cursor:pointer;
+  }
+
+  .add-word{
+    border:1px solid var(--grout); border-radius:14px; padding:12px; margin-bottom:12px;
+    background:var(--ink);
+  }
+  .add-word .label{
+    font-family:'JetBrains Mono', monospace; font-size:0.65rem; letter-spacing:0.1em;
+    text-transform:uppercase; color:var(--text-muted); margin-bottom:8px;
+  }
+  .add-word .row{ display:flex; gap:8px; }
+  .add-word input{
+    flex:1; min-width:0; padding:10px 12px; border-radius:10px; border:1px solid var(--grout);
+    background:var(--ink-soft); color:var(--text); font-family:'Inter'; font-size:0.86rem;
+  }
+  .add-word input::placeholder{ color:var(--text-muted); }
+  .add-word button{
+    flex:none; width:42px; border-radius:10px; border:none;
+    background:linear-gradient(135deg, var(--gold), var(--gold-dim)); color:#1B1206;
+    font-size:1.2rem; font-weight:700; cursor:pointer;
+  }
+
+  .sheet-footer{
+    display:flex; flex-wrap:wrap; gap:10px; padding-top:12px; margin-top:6px; border-top:1px solid var(--ink-softer);
+  }
+  .sheet-footer button{
+    flex:1 1 calc(50% - 5px); padding:11px; border-radius:12px; border:1px solid var(--grout);
+    background:var(--ink); color:var(--text); font-family:'Inter'; font-weight:600; font-size:0.82rem;
+    cursor:pointer;
+  }
+  .sheet-footer button.danger{ color:var(--brick); border-color:rgba(184,80,59,0.4); }
+  .sheet-footer button.wide{ flex-basis:100%; }
+
+  .toast{
+    position:fixed; left:50%; bottom:calc(24px + var(--safe-bottom));
+    transform:translate(-50%, 20px); background:var(--ink-soft); color:var(--text);
+    padding:10px 18px; border-radius:999px; font-size:0.82rem; border:1px solid var(--grout);
+    opacity:0; transition:all .3s ease; pointer-events:none; z-index:30;
+    font-family:'Inter';
+  }
+  .toast.show{ opacity:1; transform:translate(-50%,0); }
+
+  @media (prefers-reduced-motion: reduce){
+    .card, .card.flipped, .sheet, .sheet-backdrop{ transition:none !important; }
+  }
+
+  :focus-visible{ outline:2px solid var(--gold); outline-offset:2px; }
+</style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="mode-toggle" role="group" aria-label="Direzione di traduzione">
+      <button data-mode="es-it" class="active">ES → IT</button>
+      <button data-mode="it-es">IT → ES</button>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Sfoglia ed impostazioni">☰</button>
+  </div>
+
+  <div class="progress-wrap">
+    <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    <div class="progress-meta">
+      <span id="deckLabel">Tutte le parole</span>
+      <span id="knownCount">0 imparate</span>
+    </div>
+  </div>
+
+  <div class="stage">
+    <div class="card" id="card">
+      <div class="face front">
+        <span class="corner tl"></span><span class="corner tr"></span>
+        <span class="corner bl"></span><span class="corner br"></span>
+        <div class="lang-tag" id="frontTag">ES</div>
+        <div class="word" id="frontWord">—</div>
+        <div class="hint">Tocca per rivelare</div>
+      </div>
+      <div class="face back">
+        <span class="corner tl"></span><span class="corner tr"></span>
+        <span class="corner bl"></span><span class="corner br"></span>
+        <div class="lang-tag" id="backTag">IT</div>
+        <div class="word" id="backWord">—</div>
+        <div class="hint">Tocca per girare di nuovo</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="decknav">
+    <button id="prevBtn" aria-label="Precedente">‹</button>
+    <span class="count" id="deckCount">0 / 0</span>
+    <button id="nextBtn" aria-label="Successiva">›</button>
+  </div>
+
+  <div class="actions">
+    <button class="btn-again" id="againBtn">✕ Ancora da imparare</button>
+    <button class="btn-know" id="knowBtn">✓ La so</button>
+  </div>
+
+  <div class="utility">
+    <button id="shuffleBtn"><span class="ic">🔀</span>Mescola</button>
+    <button id="browseBtn"><span class="ic">📋</span>Sfoglia</button>
+    <button id="resetBtn"><span class="ic">↺</span>Ricomincia</button>
+  </div>
+
+  <div class="sheet-backdrop" id="sheetBackdrop"></div>
+  <div class="sheet" id="sheet">
+    <div class="handle"></div>
+    <h3>Vocabolario</h3>
+    <div class="sub"><span id="totalWords">0</span> parole in totale · <span id="storageStatus">…</span></div>
+
+    <div class="add-word">
+      <div class="label">Aggiungi una parola</div>
+      <div class="row">
+        <input type="text" id="addEs" placeholder="Spagnolo" autocomplete="off" autocorrect="off" autocapitalize="sentences" spellcheck="false">
+        <input type="text" id="addIt" placeholder="Italiano" autocomplete="off" autocorrect="off" autocapitalize="sentences" spellcheck="false">
+        <button id="addWordBtn" aria-label="Aggiungi">+</button>
+      </div>
+    </div>
+
+    <input type="text" class="search-box" id="searchBox" placeholder="Cerca una parola…" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+    <div class="filter-row">
+      <button data-filter="all" class="active">Tutte</button>
+      <button data-filter="unknown">Da ripassare</button>
+      <button data-filter="known">Imparate</button>
+      <button data-filter="mine">Tue parole</button>
+    </div>
+    <div class="word-list" id="wordList"></div>
+    <div class="sheet-footer">
+      <button id="deckAllBtn">Studia tutte</button>
+      <button id="deckUnknownBtn">Solo da ripassare</button>
+      <button id="exportBtn">⇩ Esporta dati</button>
+      <button id="importBtn">⇧ Importa dati</button>
+      <button class="danger wide" id="resetProgressBtn">Azzera progressi (tiene le tue parole)</button>
+      <input type="file" id="importFile" accept="application/json,.json" style="display:none">
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+<script>
+const BASE_VOCAB = [{"es":"Abajo","it":"Giù"},{"es":"Abandonar","it":"Abbandonare"},{"es":"Abarcar","it":"Comprendere / Abbracciare"},{"es":"Abastecer","it":"Rifornire"},{"es":"Abatir","it":"Abbattere"},{"es":"Abeja","it":"Ape"},{"es":"Abismo","it":"Abisso"},{"es":"Abogado","it":"Avvocato"},{"es":"Abolir","it":"Abolire"},{"es":"Abordar","it":"Affrontare / Intraprendere"},{"es":"Abortar","it":"Abortire / Interrompere"},{"es":"Abrazar","it":"Abbracciare"},{"es":"Abrigo","it":"Cappotto"},{"es":"Abrir","it":"Aprire"},{"es":"Absoluto","it":"Assoluto"},{"es":"Absorber","it":"Assorbire"},{"es":"Absurdo","it":"Assurdo"},{"es":"Abuelo","it":"Nonno"},{"es":"Abundante","it":"Abbondante"},{"es":"Aburrir","it":"Annoiare"},{"es":"Abuso","it":"Abuso"},{"es":"Acabar","it":"Finire / Terminare"},{"es":"Academia","it":"Accademia"},{"es":"Acariciar","it":"Accarezzare"},{"es":"Acceder","it":"Accedere"},{"es":"Accidente","it":"Incidente"},{"es":"Acción","it":"Azione"},{"es":"Aceite","it":"Olio"},{"es":"Acelerar","it":"Accelerare"},{"es":"Acento","it":"Accento"},{"es":"Aceptar","it":"Accettare"},{"es":"Acercar","it":"Avvicinare"},{"es":"Acertar","it":"Indovinare / Centrare"},{"es":"Ácido","it":"Acido"},{"es":"Aclarar","it":"Chiarire"},{"es":"Acoger","it":"Accogliere"},{"es":"Acompañar","it":"Accompagnare"},{"es":"Aconsejar","it":"Consigliare"},{"es":"Acordar","it":"Concordare"},{"es":"Acostar","it":"Mettere a letto"},{"es":"Acostumbrar","it":"Abituare"},{"es":"Actitud","it":"Atteggiamento"},{"es":"Actuar","it":"Agire / Recitare"},{"es":"Acudir","it":"Recarsi / Accorrere"},{"es":"Acuerdo","it":"Accordo"},{"es":"Acumular","it":"Accumulare"},{"es":"Acusar","it":"Accusare"},{"es":"Adaptar","it":"Adattare"},{"es":"Adecuado","it":"Adeguato"},{"es":"Adelantar","it":"Sorpassare / Anticipare"},{"es":"Además","it":"Inoltre"},{"es":"Adentro","it":"Dentro"},{"es":"Adiestrar","it":"Addestrare"},{"es":"Adivinar","it":"Indovinare"},{"es":"Adjuntar","it":"Allegare"},{"es":"Administrar","it":"Amministrare"},{"es":"Admirar","it":"Ammirare"},{"es":"Admitir","it":"Ammettere"},{"es":"Adolescente","it":"Adolescente"},{"es":"Adoptar","it":"Adottare"},{"es":"Adorar","it":"Adorare"},{"es":"Adquirir","it":"Acquisire"},{"es":"Aduana","it":"Dogana"},{"es":"Adulto","it":"Adulto"},{"es":"Advertir","it":"Avvertire"},{"es":"Aeropuerto","it":"Aeroporto"},{"es":"Afectar","it":"Colpire / Riguardare"},{"es":"Afeitar","it":"Radere"},{"es":"Afición","it":"Passione / Hobby"},{"es":"Afirmar","it":"Affermare"},{"es":"Afligir","it":"Affliggere"},{"es":"Afortunado","it":"Fortunato"},{"es":"Afuera","it":"Fuori"},{"es":"Agarrar","it":"Afferrare"},{"es":"Agencia","it":"Agenzia"},{"es":"Ágil","it":"Agile"},{"es":"Agitar","it":"Agitare"},{"es":"Agobio","it":"Oppressione / Stress"},{"es":"Agotado","it":"Esaurito / Stanco morto"},{"es":"Agotar","it":"Esaurire"},{"es":"Agradable","it":"Gradevole"},{"es":"Agradecer","it":"Ringraziare"},{"es":"Agravar","it":"Aggravare"},{"es":"Agregar","it":"Aggiungere"},{"es":"Agrio","it":"Agro / Acido"},{"es":"Agrupar","it":"Raggruppare"},{"es":"Agua","it":"Acqua"},{"es":"Aguantar","it":"Sopportare"},{"es":"Agudo","it":"Acuto"},{"es":"Águila","it":"Aquila"},{"es":"Aguja","it":"Ago"},{"es":"Agujero","it":"Buco"},{"es":"Ahogar","it":"Annegare / Soffocare"},{"es":"Ahora","it":"Ora"},{"es":"Ahorrar","it":"Risparmiare"},{"es":"Aire","it":"Aria"},{"es":"Aislado","it":"Isolato"},{"es":"Ajedrez","it":"Scacchi"},{"es":"Ajenjo","it":"Assenzio"},{"es":"Ajeno","it":"Altrui / Estraneo"},{"es":"Ajo","it":"Aglio"},{"es":"Ajustar","it":"Regolare / Adattare"},{"es":"Alabar","it":"Lodare"},{"es":"Alambre","it":"Filo di ferro"},{"es":"Alarma","it":"Allarme"},{"es":"Alba","it":"Alba"},{"es":"Albañil","it":"Muratore"},{"es":"Albergar","it":"Ospitare"},{"es":"Alcalde","it":"Sindaco"},{"es":"Alcanzar","it":"Raggiungere"},{"es":"Aleatorio","it":"Casuale"},{"es":"Alegría","it":"Gioia"},{"es":"Alejar","it":"Allontanare"},{"es":"Alentar","it":"Incoraggiare"},{"es":"Alerta","it":"Allerta"},{"es":"Aleta","it":"Pinna"},{"es":"Alfombra","it":"Tappeto"},{"es":"Alga","it":"Alga"},{"es":"Algo","it":"Qualcosa"},{"es":"Algodón","it":"Cotone"},{"es":"Alguien","it":"Qualcuno"},{"es":"Algún","it":"Qualche"},{"es":"Alianza","it":"Alleanza"},{"es":"Alimentar","it":"Alimentare"},{"es":"Aliviar","it":"Alleviare"},{"es":"Alma","it":"Anima"},{"es":"Almacén","it":"Magazzino"},{"es":"Almohada","it":"Cuscino"},{"es":"Alojamiento","it":"Alloggio"},{"es":"Alquilar","it":"Affittare"},{"es":"Alrededor","it":"Intorno"},{"es":"Alterar","it":"Alterare"},{"es":"Alternativa","it":"Alternativa"},{"es":"Alto","it":"Alto"},{"es":"Altura","it":"Altezza"},{"es":"Alumbrar","it":"Illuminare"},{"es":"Alumno","it":"Alunno"},{"es":"Alzar","it":"Alzare"},{"es":"Amable","it":"Gentile"},{"es":"Amanecer","it":"Alba / Spuntare del giorno"},{"es":"Amante","it":"Amante"},{"es":"Amar","it":"Amare"},{"es":"Amargo","it":"Amaro"},{"es":"Amarillo","it":"Giallo"},{"es":"Ambición","it":"Ambizione"},{"es":"Ambiental","it":"Ambientale"},{"es":"Ambiente","it":"Ambiente"},{"es":"Ambiguo","it":"Ambiguo"},{"es":"Ambos","it":"Entrambi"},{"es":"Ambulancia","it":"Ambulanza"},{"es":"Amenazar","it":"Minacciare"},{"es":"Amigo","it":"Amico"},{"es":"Amistad","it":"Amicizia"},{"es":"Amo","it":"Padrone"},{"es":"Amor","it":"Amore"},{"es":"Ampliar","it":"Ampliare"},{"es":"Amplio","it":"Ampio"},{"es":"Ampolla","it":"Vescica / Fiala"},{"es":"Analizar","it":"Analizzare"},{"es":"Ancho","it":"Largo"},{"es":"Anciano","it":"Anziano"},{"es":"Ancla","it":"Ancora"},{"es":"Andar","it":"Camminare"},{"es":"Anécdota","it":"Aneddoto"},{"es":"Anillo","it":"Anello"},{"es":"Anímico","it":"Dell'umore"},{"es":"Ánimo","it":"Animo / Coraggio"},{"es":"Anoche","it":"Ieri sera"},{"es":"Anotar","it":"Annotare"},{"es":"Ansiedad","it":"Ansia"},{"es":"Ansioso","it":"Ansioso"},{"es":"Anteayer","it":"L'altro ieri"},{"es":"Antena","it":"Antenna"},{"es":"Antepasado","it":"Antenato"},{"es":"Anterior","it":"Precedente"},{"es":"Antes","it":"Prima"},{"es":"Anticipar","it":"Anticipare"},{"es":"Antiguo","it":"Antico"},{"es":"Antipatía","it":"Antipatia"},{"es":"Antorcha","it":"Torcia"},{"es":"Anual","it":"Annuale"},{"es":"Anunciar","it":"Annunciare"},{"es":"Anzuelo","it":"Amo da pesca"},{"es":"Añadir","it":"Aggiungere"},{"es":"Año","it":"Anno"},{"es":"Apagar","it":"Spegnere"},{"es":"Aparato","it":"Apparecchio"},{"es":"Aparcar","it":"Parcheggiare"},{"es":"Aparecer","it":"Apparire"},{"es":"Apariencia","it":"Aspetto / Apparenza"},{"es":"Apartamento","it":"Appartamento"},{"es":"Apartar","it":"Separare / Allontanare"},{"es":"Apasionado","it":"Appassionato"},{"es":"Apellido","it":"Cognome"},{"es":"Apenas","it":"Appena / A stento"},{"es":"Apetito","it":"Appetito"},{"es":"Aplastar","it":"Schiacciare"},{"es":"Aplaudir","it":"Applaudire"},{"es":"Aplicar","it":"Applicare"},{"es":"Aplazar","it":"Rimandare"},{"es":"Apodo","it":"Soprannome"},{"es":"Aportar","it":"Apportare / Contribuire"},{"es":"Apoyar","it":"Appoggiare / Sostenere"},{"es":"Apoyo","it":"Supporto / Appoggio"},{"es":"Apreciar","it":"Apprezzare"},{"es":"Aprender","it":"Imparare"},{"es":"Apresurar","it":"Affrettare"},{"es":"Apretar","it":"Stringere / Premere"},{"es":"Aprobar","it":"Approvare / Promuovere"},{"es":"Aprovechar","it":"Approfittare / Sfruttare"},{"es":"Aproximar","it":"Avvicinare"},{"es":"Apuntar","it":"Puntare / Prendere appunti"},{"es":"Apuro","it":"Difficoltà / Fretta"},{"es":"Aquel","it":"Quello"},{"es":"Aquí","it":"Qui"},{"es":"Araña","it":"Ragno"},{"es":"Árbol","it":"Albero"},{"es":"Arcilla","it":"Argilla"},{"es":"Arco","it":"Arco"},{"es":"Arena","it":"Sabbia"},{"es":"Arma","it":"Arma"},{"es":"Armario","it":"Armadio"},{"es":"Arquitecto","it":"Architetto"},{"es":"Arrancar","it":"Avviare / Strappare"},{"es":"Arrastrar","it":"Trascinare"},{"es":"Arreglar","it":"Sistemare / Riparare"},{"es":"Arrepentir","it":"Pentirsi"},{"es":"Arriba","it":"Su / Sopra"},{"es":"Arriesgar","it":"Rischiare"},{"es":"Arrodillar","it":"Inginocchiarsi"},{"es":"Arrojar","it":"Lanciare / Buttare"},{"es":"Arroz","it":"Riso"},{"es":"Arte","it":"Arte"},{"es":"Artículo","it":"Articolo"},{"es":"Artificial","it":"Artificiale"},{"es":"Artista","it":"Artista"},{"es":"Asado","it":"Arrosto"},{"es":"Asaltar","it":"Assalire"},{"es":"Asar","it":"Arrostire"},{"es":"Ascensor","it":"Ascensore"},{"es":"Asco","it":"Disgusto"},{"es":"Asegurar","it":"Assicurare"},{"es":"Asesino","it":"Assassino"},{"es":"Asesorar","it":"Consigliare / Fare consulenza"},{"es":"Así","it":"Così"},{"es":"Asiento","it":"Posto a sedere"},{"es":"Asignar","it":"Assegnare"},{"es":"Asistir","it":"Assistere / Partecipare"},{"es":"Asociar","it":"Associare"},{"es":"Asomar","it":"Sporgere / Affacciarsi"},{"es":"Asombrar","it":"Stupire"},{"es":"Aspecto","it":"Aspetto"},{"es":"Áspero","it":"Ruvido / Aspero"},{"es":"Aspirar","it":"Aspirare"},{"es":"Astro","it":"Astro"},{"es":"Asumir","it":"Assumere (responsabilità)"},{"es":"Asunto","it":"Questione / Faccenda"},{"es":"Asustar","it":"Spaventare"},{"es":"Atacar","it":"Attaccare"},{"es":"Atajo","it":"Scorciatoia"},{"es":"Atar","it":"Legare"},{"es":"Atardecer","it":"Tramonto"},{"es":"Atención","it":"Attenzione"},{"es":"Atento","it":"Attento"},{"es":"Aterrizar","it":"Atterrare"},{"es":"Aterrorizar","it":"Terrorizzare"},{"es":"Atleta","it":"Atleta"},{"es":"Atmósfera","it":"Atmosfera"},{"es":"Atraer","it":"Attrarre"},{"es":"Atrapar","it":"Catturare"},{"es":"Atrás","it":"Indietro"},{"es":"Atrasar","it":"Ritardare"},{"es":"Atreverse","it":"Osare"},{"es":"Atribuir","it":"Attribuire"},{"es":"Atropellar","it":"Investire (con un veicolo)"},{"es":"Audaz","it":"Audace"},{"es":"Aula","it":"Aula"},{"es":"Aullar","it":"Ululare"},{"es":"Aumentar","it":"Aumentare"},{"es":"Aún","it":"Ancora"},{"es":"Aunque","it":"Anche se"},{"es":"Auricular","it":"Auricolare"},{"es":"Ausencia","it":"Assenza"},{"es":"Automóvil","it":"Automobile"},{"es":"Autor","it":"Autore"},{"es":"Autoridad","it":"Autorità"},{"es":"Autorizar","it":"Autorizzare"},{"es":"Auxilio","it":"Soccorso"},{"es":"Avance","it":"Progresso"},{"es":"Avanzar","it":"Avanzare"},{"es":"Avaro","it":"Avaro"},{"es":"Ave","it":"Uccello"},{"es":"Avena","it":"Avena"},{"es":"Aventurar","it":"Avventurare"},{"es":"Avergonzar","it":"Vergognare"},{"es":"Avería","it":"Guasto"},{"es":"Averiguar","it":"Scoprire / Verificare"},{"es":"Aviación","it":"Aviazione"},{"es":"Avión","it":"Aereo"},{"es":"Avisar","it":"Avvisare"},{"es":"Avispa","it":"Vespa"},{"es":"Ayer","it":"Ieri"},{"es":"Ayuda","it":"Aiuto"},{"es":"Ayunar","it":"Digiunare"},{"es":"Ayuntamiento","it":"Municipio / Comune"},{"es":"Azafata","it":"Hostess"},{"es":"Azar","it":"Caso / Azzardo"},{"es":"Azúcar","it":"Zucchero"},{"es":"Azul","it":"Blu"},{"es":"Bajo","it":"Sotto / Basso"},{"es":"Bala","it":"Proiettile"},{"es":"Balance","it":"Bilancio"},{"es":"Balcón","it":"Balcone"},{"es":"Bañar","it":"Fare il bagno"},{"es":"Bañador","it":"Costume da bagno"},{"es":"Bando","it":"Fazione"},{"es":"Bandera","it":"Bandiera"},{"es":"Banquero","it":"Banchiere"},{"es":"Barato","it":"Economico"},{"es":"Barba","it":"Barba"},{"es":"Barco","it":"Barca"},{"es":"Barrer","it":"Spazzare"},{"es":"Barrio","it":"Quartiere"},{"es":"Barro","it":"Fango"},{"es":"Báscula","it":"Bilancia"},{"es":"Básico","it":"Basico"},{"es":"Bastante","it":"Abbastanza"},{"es":"Bastar","it":"Bastare"},{"es":"Basura","it":"Spazzatura"},{"es":"Batalla","it":"Battaglia"},{"es":"Batir","it":"Sbattere / Battere"},{"es":"Bautizar","it":"Battezzare"},{"es":"Bebé","it":"Neonato"},{"es":"Beber","it":"Bere"},{"es":"Bebida","it":"Bevanda"},{"es":"Beca","it":"Borsa di studio"},{"es":"Belleza","it":"Bellezza"},{"es":"Bello","it":"Bello"},{"es":"Bendecir","it":"Benedire"},{"es":"Beneficio","it":"Beneficio"},{"es":"Beso","it":"Bacio"},{"es":"Biblioteca","it":"Biblioteca"},{"es":"Bicicleta","it":"Bicicletta"},{"es":"Bien","it":"Bene"},{"es":"Bienestar","it":"Benessere"},{"es":"Billete","it":"Biglietto / Banconota"},{"es":"Blanco","it":"Bianco"},{"es":"Blando","it":"Morbido"},{"es":"Blandir","it":"Brandire"},{"es":"Bloquear","it":"Bloccare"},{"es":"Boca","it":"Bocca"},{"es":"Boda","it":"Matrimonio"},{"es":"Boleto","it":"Biglietto (Lotteria/Viaggio)"},{"es":"Bolsa","it":"Borsa / Sacchetto"},{"es":"Bolsillo","it":"Tasca"},{"es":"Bomba","it":"Bomba"},{"es":"Bombero","it":"Vigile del fuoco"},{"es":"Bondad","it":"Bontà"},{"es":"Bonito","it":"Bello / Carino"},{"es":"Borracho","it":"Ubriaco"},{"es":"Borrar","it":"Cancellare"},{"es":"Bosque","it":"Bosco"},{"es":"Bota","it":"Stivale"},{"es":"Botella","it":"Bottiglia"},{"es":"Botón","it":"Bottone"},{"es":"Bóveda","it":"Volta"},{"es":"Brazo","it":"Braccio"},{"es":"Breve","it":"Breve"},{"es":"Brillante","it":"Brillante"},{"es":"Brillar","it":"Brillare"},{"es":"Brincar","it":"Saltare"},{"es":"Broma","it":"Scherzo"},{"es":"Bronce","it":"Bronzo"},{"es":"Bruja","it":"Strega"},{"es":"Bruma","it":"Foschia"},{"es":"Brusco","it":"Brusco / Improvviso"},{"es":"Bruto","it":"Bruto / Grezzo"},{"es":"Bucear","it":"Fare immersioni"},{"es":"Bucle","it":"Ciclo / Ricciolo"},{"es":"Bueno","it":"Buono"},{"es":"Búho","it":"Gufo"},{"es":"Buitre","it":"Avvoltoio"},{"es":"Bulla","it":"Frastuono"},{"es":"Bulto","it":"Pacco / Gonfiore"},{"es":"Burbuja","it":"Bolla"},{"es":"Burlar","it":"Prendere in giro"},{"es":"Burro","it":"Asino"},{"es":"Buscar","it":"Cercare"},{"es":"Búsqueda","it":"Ricerca"},{"es":"Buzón","it":"Cassetta della posta"},{"es":"Caballo","it":"Cavallo"},{"es":"Cabaña","it":"Capanna"},{"es":"Cabello","it":"Capello"},{"es":"Caber","it":"Entrarci (spazio)"},{"es":"Cabeza","it":"Testa"},{"es":"Cabo","it":"Capo"},{"es":"Cadena","it":"Catena"},{"es":"Caer","it":"Cadere"},{"es":"Café","it":"Caffè"},{"es":"Caja","it":"Scatola / Cassa"},{"es":"Cajero","it":"Cassiere"},{"es":"Cajón","it":"Cassetto"},{"es":"Calcular","it":"Calcolare"},{"es":"Cálido","it":"Caldo"},{"es":"Caliente","it":"Caldo"},{"es":"Callar","it":"Tacere"},{"es":"Calle","it":"Strada"},{"es":"Calma","it":"Calma"},{"es":"Calor","it":"Calore"},{"es":"Calvo","it":"Calvo"},{"es":"Calzar","it":"Calzare"},{"es":"Cama","it":"Letto"},{"es":"Cámara","it":"Macchina fotografica / Telecamera"},{"es":"Camarero","it":"Cameriere"},{"es":"Cambiar","it":"Cambiare"},{"es":"Caminar","it":"Camminare"},{"es":"Camino","it":"Sentiero / Via"},{"es":"Camión","it":"Camion"},{"es":"Camisa","it":"Camicia"},{"es":"Campana","it":"Campana"},{"es":"Campeón","it":"Campione"},{"es":"Campo","it":"Campo"},{"es":"Canal","it":"Canale"},{"es":"Canasta","it":"Cesto"},{"es":"Canción","it":"Canzone"},{"es":"Candidato","it":"Candidato"},{"es":"Cansado","it":"Stanco"},{"es":"Cantar","it":"Cantare"},{"es":"Cantidad","it":"Quantità"},{"es":"Capa","it":"Strato / Mantello"},{"es":"Capacidad","it":"Capacità"},{"es":"Capaz","it":"Capace"},{"es":"Capital","it":"Capitale"},{"es":"Capítulo","it":"Capitolo"},{"es":"Cara","it":"Viso / Faccia"},{"es":"Caracol","it":"Lumaca"},{"es":"Carácter","it":"Carattere"},{"es":"Caramelo","it":"Caramella"},{"es":"Cárcel","it":"Carcere"},{"es":"Carencia","it":"Carenza / Mancanza"},{"es":"Carga","it":"Carico"},{"es":"Caricia","it":"Carezza"},{"es":"Cariño","it":"Affetto"},{"es":"Carne","it":"Carne"},{"es":"Caro","it":"Costoso"},{"es":"Carpintero","it":"Falegname"},{"es":"Carrera","it":"Corsa / Carriera"},{"es":"Carretera","it":"Strada (extraurbana)"},{"es":"Carta","it":"Lettera / Carta da gioco"},{"es":"Cartera","it":"Portafoglio"},{"es":"Cartel","it":"Cartello / Manifesto"},{"es":"Casa","it":"Casa"},{"es":"Casar","it":"Sposare"},{"es":"Cascada","it":"Cascata"},{"es":"Cáscara","it":"Guscio / Buccia"},{"es":"Casco","it":"Casco"},{"es":"Casi","it":"Quasi"},{"es":"Caso","it":"Caso"},{"es":"Castigo","it":"Castigo"},{"es":"Castillo","it":"Castello"},{"es":"Casualidad","it":"Casualità"},{"es":"Catarro","it":"Raffreddore"},{"es":"Causa","it":"Causa"},{"es":"Cazar","it":"Cacciare"},{"es":"Cazuela","it":"Casseruola"},{"es":"Cebolla","it":"Cipolla"},{"es":"Ceder","it":"Cedere"},{"es":"Ciego","it":"Cieco"},{"es":"Cielo","it":"Cielo"},{"es":"Cien","it":"Cento"},{"es":"Ciencia","it":"Scienza"},{"es":"Científico","it":"Scienziato"},{"es":"Cierto","it":"Certo"},{"es":"Ciervo","it":"Cervo"},{"es":"Cifra","it":"Cifra / Numero"},{"es":"Cigarrillo","it":"Sigaretta"},{"es":"Cima","it":"Cima"},{"es":"Cinta","it":"Nastro"},{"es":"Cinturón","it":"Cintura"},{"es":"Círculo","it":"Cerchio"},{"es":"Circunstancia","it":"Circostanza"},{"es":"Cirugía","it":"Chirurgia"},{"es":"Cita","it":"Appuntamento / Citazione"},{"es":"Ciudad","it":"Città"},{"es":"Ciudadano","it":"Cittadino"},{"es":"Civil","it":"Civile"},{"es":"Claridad","it":"Chiarezza"},{"es":"Claro","it":"Chiaro"},{"es":"Clase","it":"Classe"},{"es":"Clave","it":"Chiave (figurato) / Codice"},{"es":"Cliente","it":"Cliente"},{"es":"Clima","it":"Clima"},{"es":"Clínica","it":"Clinica"},{"es":"Cobre","it":"Rame"},{"es":"Cobrar","it":"Incassare / Riscuotere"},{"es":"Coche","it":"Macchina"},{"es":"Cochino","it":"Maiale / Sporco"},{"es":"Cocina","it":"Cucina"},{"es":"Codicia","it":"Avidità"},{"es":"Código","it":"Codice"},{"es":"Codo","it":"Gomito"},{"es":"Coger","it":"Prendere (attenzione all'uso in America Latina)"},{"es":"Coincidir","it":"Coincidere"},{"es":"Cojo","it":"Zoppo"},{"es":"Cola","it":"Coda"},{"es":"Colaborar","it":"Collaborare"},{"es":"Colchón","it":"Materasso"},{"es":"Colega","it":"Collega"},{"es":"Colegio","it":"Scuola"},{"es":"Colgar","it":"Appendere / Riagganciare"},{"es":"Colina","it":"Collina"},{"es":"Colocar","it":"Collocare / Posizionare"},{"es":"Color","it":"Colore"},{"es":"Columna","it":"Colonna"},{"es":"Combatir","it":"Combattere"},{"es":"Combinar","it":"Combinare"},{"es":"Comentar","it":"Commentare"},{"es":"Comenzar","it":"Cominciare"},{"es":"Comer","it":"Mangiare"},{"es":"Comercial","it":"Commerciale"},{"es":"Comercio","it":"Commercio"},{"es":"Cometer","it":"Commettere"},{"es":"Cómico","it":"Comico"},{"es":"Comida","it":"Cibo / Pasto"},{"es":"Comisión","it":"Commissione"},{"es":"Como","it":"Come"},{"es":"Comodidad","it":"Comodità"},{"es":"Cómodo","it":"Comodo"},{"es":"Compañero","it":"Compagno"},{"es":"Compañía","it":"Compagnia"},{"es":"Comparar","it":"Comparare"},{"es":"Compartir","it":"Condividere"},{"es":"Compás","it":"Compasso / Ritmo"},{"es":"Compasión","it":"Compassione"},{"es":"Competir","it":"Competere"},{"es":"Complacer","it":"Compiacere"},{"es":"Complejo","it":"Complesso"},{"es":"Completar","it":"Completare"},{"es":"Completo","it":"Completo"},{"es":"Complicar","it":"Complicare"},{"es":"Cómplice","it":"Complice"},{"es":"Comportamiento","it":"Comportamento"},{"es":"Comprar","it":"Comprare"},{"es":"Comprender","it":"Comprendere"},{"es":"Comprobar","it":"Verificare / Controllare"},{"es":"Comprometido","it":"Impegnato / Compromesso"},{"es":"Compromiso","it":"Impegno"},{"es":"Computadora","it":"Computer"},{"es":"Común","it":"Comune"},{"es":"Comunicar","it":"Comunicare"},{"es":"Comunidad","it":"Comunità"},{"es":"Con","it":"Con"},{"es":"Conceder","it":"Concedere"},{"es":"Concentrar","it":"Concentrare"},{"es":"Concepto","it":"Concetto"},{"es":"Concienciación","it":"Consapevolezza"},{"es":"Concierto","it":"Concerto"},{"es":"Concluir","it":"Concludere"},{"es":"Concreto","it":"Concreto"},{"es":"Condenar","it":"Condannare"},{"es":"Condición","it":"Condizione"},{"es":"Conducir","it":"Guidare"},{"es":"Conducta","it":"Comportamento"},{"es":"Conejo","it":"Coniglio"},{"es":"Confesar","it":"Confessare"},{"es":"Confianza","it":"Fiducia"},{"es":"Confiar","it":"Confidare / Fidarsi"},{"es":"Confirmar","it":"Confermare"},{"es":"Conflicto","it":"Conflitto"},{"es":"Conforme","it":"Conforme"},{"es":"Confundir","it":"Confondere"},{"es":"Congelar","it":"Congelare"},{"es":"Congreso","it":"Congresso"},{"es":"Conjunto","it":"Insieme / Complesso"},{"es":"Conmover","it":"Commuovere"},{"es":"Conocer","it":"Conoscere"},{"es":"Conocimiento","it":"Conoscenza"},{"es":"Conquistar","it":"Conquistare"},{"es":"Consciencia","it":"Coscienza"},{"es":"Consecuencia","it":"Conseguenza"},{"es":"Conseguir","it":"Ottenere"},{"es":"Consejo","it":"Consiglio"},{"es":"Consensuar","it":"Trovare un consenso"},{"es":"Conservar","it":"Conservare"},{"es":"Considerar","it":"Considerare"},{"es":"Consistir","it":"Consistere"},{"es":"Consolar","it":"Consolare"},{"es":"Constante","it":"Costante"},{"es":"Constituir","it":"Costituire"},{"es":"Construir","it":"Costruire"},{"es":"Consuelo","it":"Conforto"},{"es":"Consultar","it":"Consultare"},{"es":"Consumir","it":"Consumare"},{"es":"Contacto","it":"Contatto"},{"es":"Contagiar","it":"Contagiare"},{"es":"Contaminación","it":"Inquinamento"},{"es":"Contar","it":"Contare / Raccontare"},{"es":"Contemplar","it":"Contemplare / Prevedere"},{"es":"Contener","it":"Contenere"},{"es":"Contento","it":"Contento"},{"es":"Contestar","it":"Rispondere"},{"es":"Contexto","it":"Contesto"},{"es":"Contigo","it":"Con te"},{"es":"Continuar","it":"Continuare"},{"es":"Contra","it":"Contro"},{"es":"Contradecir","it":"Contraddire"},{"es":"Contrario","it":"Contrario"},{"es":"Contraste","it":"Contrasto"},{"es":"Contratar","it":"Assumere (lavoro)"},{"es":"Controlar","it":"Controllare"},{"es":"Convencer","it":"Convincere"},{"es":"Conveniente","it":"Conveniente"},{"es":"Conversar","it":"Conversare"},{"es":"Convertir","it":"Convertire"},{"es":"Copa","it":"Coppa / Calice"},{"es":"Copiar","it":"Copiare"},{"es":"Corazón","it":"Cuore"},{"es":"Corbata","it":"Cravatta"},{"es":"Cordero","it":"Agnello"},{"es":"Corona","it":"Corona"},{"es":"Correcto","it":"Corretto"},{"es":"Corregir","it":"Correggere"},{"es":"Correo","it":"Posta"},{"es":"Correr","it":"Correre"},{"es":"Correspondencia","it":"Corrispondenza"},{"es":"Corriente","it":"Corrente"},{"es":"Cortar","it":"Tagliare"},{"es":"Corte","it":"Taglio / Corte"},{"es":"Cortesía","it":"Cortesia"},{"es":"Corto","it":"Corto"},{"es":"Cosa","it":"Cosa"},{"es":"Cosecha","it":"Raccolto"},{"es":"Coser","it":"Cucire"},{"es":"Cosmos","it":"Cosmo"},{"es":"Costa","it":"Costa"},{"es":"Costar","it":"Costare"},{"es":"Costumbre","it":"Abitudine"},{"es":"Cotilla","it":"Pettegolo"},{"es":"Crear","it":"Creare"},{"es":"Crecer","it":"Crescere"},{"es":"Creencia","it":"Credenza"},{"es":"Creer","it":"Credere"},{"es":"Crema","it":"Crema"},{"es":"Criar","it":"Allevare / Crescere"},{"es":"Crimen","it":"Crimine"},{"es":"Crisis","it":"Crisi"},{"es":"Cristal","it":"Cristallo / Vetro"},{"es":"Crítica","it":"Critica"},{"es":"Cruel","it":"Crudele"},{"es":"Cruzar","it":"Attraversare"},{"es":"Cuaderno","it":"Quaderno"},{"es":"Cuadro","it":"Quadro"},{"es":"Cualidad","it":"Qualità"},{"es":"Cualquier","it":"Qualsiasi"},{"es":"Cuando","it":"Quando"},{"es":"Cuanto","it":"Quanto"},{"es":"Cuarto","it":"Quarto / Stanza"},{"es":"Cubierto","it":"Posata / Coperto"},{"es":"Cubrir","it":"Coprire"},{"es":"Cuchara","it":"Cucchiaio"},{"es":"Cuchillo","it":"Coltello"},{"es":"Cuello","it":"Collo"},{"es":"Cuenta","it":"Conto"},{"es":"Cuento","it":"Racconto"},{"es":"Cuerda","it":"Corda"},{"es":"Cuerno","it":"Corno"},{"es":"Cuero","it":"Cuoio"},{"es":"Cuerpo","it":"Corpo"},{"es":"Cuervo","it":"Corvo"},{"es":"Cuestión","it":"Questione"},{"es":"Cueva","it":"Grotta"},{"es":"Cuidado","it":"Cura / Attenzione"},{"es":"Cuidar","it":"Curare / Badi a"},{"es":"Culpa","it":"Colpa"},{"es":"Cultivar","it":"Coltivare"},{"es":"Cultura","it":"Cultura"},{"es":"Cumpleaños","it":"Compleanno"},{"es":"Cumplir","it":"Adempiere / Compiere"},{"es":"Cuna","it":"Culla"},{"es":"Curar","it":"Curare"},{"es":"Curiosidad","it":"Curiosità"},{"es":"Curioso","it":"Curioso"},{"es":"Curso","it":"Corso"},{"es":"Curva","it":"Curva"},{"es":"Dado","it":"Dado"},{"es":"Dama","it":"Dama"},{"es":"Dañar","it":"Danneggiare"},{"es":"Daño","it":"Danno"},{"es":"Dar","it":"Dare"},{"es":"Dato","it":"Dato"},{"es":"Debate","it":"Dibattito"},{"es":"Deber","it":"Dovere"},{"es":"Débil","it":"Debole"},{"es":"Debilidad","it":"Debolezza"},{"es":"Década","it":"Decennio"},{"es":"Decadencia","it":"Decadenza"},{"es":"Decente","it":"Decente"},{"es":"Decepcionar","it":"Deludere"},{"es":"Decidir","it":"Decidere"},{"es":"Decir","it":"Dire"},{"es":"Decisión","it":"Decisione"},{"es":"Declarar","it":"Dichiarar"},{"es":"Decorar","it":"Decorare"},{"es":"Dedo","it":"Dito"},{"es":"Defecto","it":"Difetto"},{"es":"Defender","it":"Difendere"},{"es":"Defensa","it":"Difesa"},{"es":"Definir","it":"Definire"},{"es":"Definitivo","it":"Definitivo"},{"es":"Dejar","it":"Lasciare"},{"es":"Delante","it":"Davanti"},{"es":"Delegar","it":"Delegare"},{"es":"Delgado","it":"Magro"},{"es":"Delicado","it":"Delicato"},{"es":"Delito","it":"Delitto"},{"es":"Demanda","it":"Domanda / Richiesta"},{"es":"Demasiado","it":"Troppo"},{"es":"Democracia","it":"Democrazia"},{"es":"Demostrar","it":"Dimostrare"},{"es":"Demora","it":"Ritardo"},{"es":"Denegar","it":"Negare"},{"es":"Denso","it":"Denso"},{"es":"Denunciar","it":"Denunciare"},{"es":"Depender","it":"Dipendere"},{"es":"Deporte","it":"Sport"},{"es":"Depositar","it":"Depositare"},{"es":"Deprimir","it":"Deprimere"},{"es":"Derecho","it":"Destro / Diritto"},{"es":"Derivar","it":"Derivare"},{"es":"Derramar","it":"Versare / Spargere"},{"es":"Derretir","it":"Sciogliere"},{"es":"Derrotar","it":"Sconfiggere"},{"es":"Desafío","it":"Sfida"},{"es":"Desaparecer","it":"Scomparire"},{"es":"Desarrollar","it":"Sviluppare"},{"es":"Desastre","it":"Disastro"},{"es":"Desayuno","it":"Colazione"},{"es":"Descansar","it":"Riposare"},{"es":"Descanso","it":"Riposo"},{"es":"Descargar","it":"Scaricare"},{"es":"Descender","it":"Scendere"},{"es":"Desconfiar","it":"Diffidare"},{"es":"Desconocer","it":"Ignorare"},{"es":"Describir","it":"Descrivere"},{"es":"Descubrir","it":"Scoprire"},{"es":"Descuento","it":"Sconto"},{"es":"Descuido","it":"Disattenzione / Trascuratezza"},{"es":"Desde","it":"Da"},{"es":"Desear","it":"Desiderare"},{"es":"Desechar","it":"Scartare"},{"es":"Desempeñar","it":"Svolgere (un ruolo/lavoro)"},{"es":"Deseo","it":"Desiderio"},{"es":"Desesperar","it":"Disperare"},{"es":"Desfilar","it":"Sfilare"},{"es":"Desgarrar","it":"Lacerare"},{"es":"Desgaste","it":"Usura"},{"es":"Desgracia","it":"Disgrazia"},{"es":"Deshacer","it":"Disfare"},{"es":"Desierto","it":"Deserto"},{"es":"Desigual","it":"Disuguale"},{"es":"Deslizar","it":"Scivolare"},{"es":"Desmayar","it":"Svenire"},{"es":"Desnudo","it":"Nudo"},{"es":"Desorden","it":"Disordine"},{"es":"Despacio","it":"Lentamente"},{"es":"Despacho","it":"Ufficio"},{"es":"Despedir","it":"Licenziare / Salutare"},{"es":"Despegar","it":"Decollare"},{"es":"Despertar","it":"Svegliare"},{"es":"Desplazar","it":"Spostare"},{"es":"Despreciar","it":"Disprezzare"},{"es":"Después","it":"Dopo"},{"es":"Destacar","it":"Risaltare / Evidenziare"},{"es":"Destino","it":"Destino"},{"es":"Destruir","it":"Distruggere"},{"es":"Desventaja","it":"Svantaggio"},{"es":"Detallar","it":"Dettagliare"},{"es":"Detalle","it":"Dettaglio"},{"es":"Detectar","it":"Rilevare"},{"es":"Detener","it":"Fermare"},{"es":"Determinar","it":"Determinare"},{"es":"Detrás","it":"Dietro"},{"es":"Deuda","it":"Debito"},{"es":"Devolver","it":"Restituire"},{"es":"Día","it":"Giorno"},{"es":"Diablo","it":"Diavolo"},{"es":"Diálogo","it":"Dialogo"},{"es":"Diario","it":"Quotidiano / Diario"},{"es":"Dibujar","it":"Disegnare"},{"es":"Diccionario","it":"Dizionario"},{"es":"Dicha","it":"Felicità / Fortuna"},{"es":"Dicho","it":"Detto"},{"es":"Diente","it":"Dente"},{"es":"Dieta","it":"Dieta"},{"es":"Diferencia","it":"Differenza"},{"es":"Diferente","it":"Differente"},{"es":"Dificultad","it":"Difficoltà"},{"es":"Difícil","it":"Difficile"},{"es":"Difundir","it":"Diffondere"},{"es":"Digerir","it":"Digerire"},{"es":"Digno","it":"Degno"},{"es":"Diluir","it":"Diluire"},{"es":"Dimensión","it":"Dimensione"},{"es":"Dinámico","it":"Dinamico"},{"es":"Dinero","it":"Denaro"},{"es":"Dios","it":"Dio"},{"es":"Diploma","it":"Diploma"},{"es":"Diputado","it":"Deputato"},{"es":"Dirección","it":"Direzione / Indirizzo"},{"es":"Directo","it":"Diretto"},{"es":"Director","it":"Direttore"},{"es":"Dirigir","it":"Dirigere"},{"es":"Disciplina","it":"Disciplina"},{"es":"Disco","it":"Disco"},{"es":"Discrepar","it":"Discrepare / Essere in disaccordo"},{"es":"Disculpar","it":"Scusare"},{"es":"Discurso","it":"Discorso"},{"es":"Discutir","it":"Discutere"},{"es":"Diseñar","it":"Disegnare (Progettare)"},{"es":"Disfrutar","it":"Godere / Divertirsi"},{"es":"Disgusto","it":"Dispiacere / Litigio"},{"es":"Disminuir","it":"Diminuire"},{"es":"Disparar","it":"Sparare"},{"es":"Disponer","it":"Disporre"},{"es":"Disponible","it":"Disponibile"},{"es":"Dispositivo","it":"Dispositivo"},{"es":"Disposición","it":"Disposizione"},{"es":"Distancia","it":"Distanza"},{"es":"Distinguir","it":"Distinguere"},{"es":"Distinto","it":"Distinto / Diverso"},{"es":"Distraer","it":"Distrarre"},{"es":"Distribuir","it":"Distribuire"},{"es":"Diverso","it":"Diverso"},{"es":"Divertido","it":"Divertente"},{"es":"Divertir","it":"Divertire"},{"es":"Dividir","it":"Dividere"},{"es":"Divino","it":"Divino"},{"es":"Divorcio","it":"Divorzio"},{"es":"Doblar","it":"Piegare / Girare"},{"es":"Doble","it":"Doppio"},{"es":"Doctor","it":"Dottore"},{"es":"Documento","it":"Documento"},{"es":"Doler","it":"Fare male"},{"es":"Dolor","it":"Dolore"},{"es":"Doméstico","it":"Domestico"},{"es":"Dominar","it":"Dominare"},{"es":"Domingo","it":"Domenica"},{"es":"Don","it":"Dono"},{"es":"Donde","it":"Dove"},{"es":"Dorado","it":"Dorato"},{"es":"Dormir","it":"Dormire"},{"es":"Dorso","it":"Dorso"},{"es":"Dos","it":"Due"},{"es":"Dosis","it":"Dose"},{"es":"Dramático","it":"Drammatico"},{"es":"Duda","it":"Dubbio"},{"es":"Dudar","it":"Dubitare"},{"es":"Dueño","it":"Proprietario / Padrone"},{"es":"Dulce","it":"Dolce"},{"es":"Duplicar","it":"Duplicare"},{"es":"Durar","it":"Durare"},{"es":"Duro","it":"Duro"},{"es":"Echar","it":"Buttare / Versare"},{"es":"Eco","it":"Eco"},{"es":"Ecológico","it":"Ecologico"},{"es":"Economía","it":"Economia"},{"es":"Económico","it":"Economico"},{"es":"Ecosistema","it":"Ecosistema"},{"es":"Ecuador","it":"Equatore"},{"es":"Edad","it":"Età"},{"es":"Edición","it":"Edizione"},{"es":"Edificio","it":"Edificio"},{"es":"Editar","it":"Modificare / Pubblicare"},{"es":"Educar","it":"Educare"},{"es":"Efectivo","it":"Effettivo / Contante"},{"es":"Efecto","it":"Effetto"},{"es":"Eficaz","it":"Efficace"},{"es":"Eficiente","it":"Efficiente"},{"es":"Esfuerzo","it":"Sforzo"},{"es":"Egoísmo","it":"Egoismo"},{"es":"Eje","it":"Asse"},{"es":"Ejecutar","it":"Eseguire"},{"es":"Ejemplo","it":"Esempio"},{"es":"Ejercer","it":"Esercitare"},{"es":"Ejercicio","it":"Esercizio"},{"es":"Ejército","it":"Esercito"},{"es":"Elección","it":"Elezione / Scelta"},{"es":"Eléctrico","it":"Elettrico"},{"es":"Elegante","it":"Elegante"},{"es":"Elegir","it":"Scegliere"},{"es":"Elemento","it":"Elemento"},{"es":"Elevar","it":"Elevare"},{"es":"Eliminar","it":"Eliminare"},{"es":"Elogiar","it":"Elogiare"},{"es":"Emancipar","it":"Emancipare"},{"es":"Embarazo","it":"Gravidanza"},{"es":"Embarcar","it":"Imbarcare"},{"es":"Embargo (Sin embargo)","it":"Tuttavia"},{"es":"Embajada","it":"Ambasciata"},{"es":"Embotellamiento","it":"Ingorgo stradale"},{"es":"Embrujo","it":"Incantesimo"},{"es":"Emisión","it":"Emissione"},{"es":"Emitir","it":"Emettere"},{"es":"Emoción","it":"Emozione"},{"es":"Empatar","it":"Pareggiare"},{"es":"Empate","it":"Pareggio"},{"es":"Empeño","it":"Impegno"},{"es":"Empeorar","it":"Peggiorare"},{"es":"Emperador","it":"Imperatore"},{"es":"Empezar","it":"Iniziare"},{"es":"Empleado","it":"Impiegato"},{"es":"Empleo","it":"Impiego / Lavoro"},{"es":"Empresa","it":"Azienda"},{"es":"Empujar","it":"Spingere"},{"es":"Enamorar","it":"Innamorare"},{"es":"Encajar","it":"Incastrare / Adattarsi"},{"es":"Encantar","it":"Incantare / Piacere molto"},{"es":"Encender","it":"Accendere"},{"es":"Encerrar","it":"Rinchiudere"},{"es":"Encima","it":"Sopra"},{"es":"Encontrar","it":"Trovare"},{"es":"Encuentro","it":"Incontro"},{"es":"Enemigo","it":"Nemico"},{"es":"Energía","it":"Energia"},{"es":"Enero","it":"Gennaio"},{"es":"Enfadar","it":"Arrabbiarsi"},{"es":"Enfermedad","it":"Malattia"},{"es":"Enfermo","it":"Malato"},{"es":"Enfocar","it":"Mettere a fuoco / Concentrarsi"},{"es":"Enfrentarse","it":"Affrontarsi / Scontrarsi"},{"es":"Engañar","it":"Ingannare"},{"es":"Enlace","it":"Link / Collegamento"},{"es":"Enojar","it":"Arrabbiarsi"},{"es":"Enorme","it":"Enorme"},{"es":"Enriquecer","it":"Arricchire"},{"es":"Ensayar","it":"Provare (teatro/musica)"},{"es":"Ensayo","it":"Saggio / Prova"},{"es":"Enseñar","it":"Insegnare / Mostrare"},{"es":"Entender","it":"Capire"},{"es":"Enterar","it":"Venire a sapere"},{"es":"Entidad","it":"Entità"},{"es":"Entonces","it":"Allora"},{"es":"Entorno","it":"Ambiente / Contesto"},{"es":"Entrada","it":"Ingresso / Biglietto"},{"es":"Entrar","it":"Entrare"},{"es":"Entre","it":"Tra / Fra"},{"es":"Entregar","it":"Consegnare"},{"es":"Entrenar","it":"Allenare"},{"es":"Entrevista","it":"Intervista / Colloquio"},{"es":"Entusiasmo","it":"Entusiasmo"},{"es":"Envase","it":"Contenitore"},{"es":"Enviar","it":"Inviare"},{"es":"Envidia","it":"Invidia"},{"es":"Episodio","it":"Episodio"},{"es":"Época","it":"Epoca"},{"es":"Equilibrio","it":"Equilibrio"},{"es":"Equipaje","it":"Bagaglio"},{"es":"Equipo","it":"Squadra / Attrezzatura"},{"es":"Equivocar","it":"Sbagliare"},{"es":"Error","it":"Errore"},{"es":"Escalera","it":"Scala"},{"es":"Escándalo","it":"Scandalo"},{"es":"Escapar","it":"Scappare"},{"es":"Escaso","it":"Scarso"},{"es":"Escena","it":"Scena"},{"es":"Escoger","it":"Scegliere"},{"es":"Esconder","it":"Nascondere"},{"es":"Escribir","it":"Scrivere"},{"es":"Escritor","it":"Scrittore"},{"es":"Escuchar","it":"Ascoltare"},{"es":"Escudo","it":"Scudo"},{"es":"Escuela","it":"Scuola"},{"es":"Esencia","it":"Essenza"},{"es":"Esfera","it":"Sfera"},{"es":"Espacio","it":"Spazio"},{"es":"Espalda","it":"Schiena"},{"es":"Espanto","it":"Spavento"},{"es":"España","it":"Spagna"},{"es":"Español","it":"Spagnolo"},{"es":"Especial","it":"Speciale"},{"es":"Especie","it":"Specie"},{"es":"Espectáculo","it":"Spettacolo"},{"es":"Espejo","it":"Specchio"},{"es":"Esperanza","it":"Speranza"},{"es":"Esperar","it":"Aspettare / Sperare"},{"es":"Espeso","it":"Denso / Spesso"},{"es":"Espíritu","it":"Spirito"},{"es":"Esposa","it":"Moglie"},{"es":"Establecer","it":"Stabilire"},{"es":"Estación","it":"Stazione / Stagione"},{"es":"Estado","it":"Stato"},{"es":"Estallar","it":"Esplodere / Scoppiare"},{"es":"Estancia","it":"Soggiorno"},{"es":"Estanque","it":"Stagno"},{"es":"Estar","it":"Stare / Essere"},{"es":"Estatua","it":"Statua"},{"es":"Este","it":"Questo / Est"},{"es":"Estilo","it":"Stile"},{"es":"Estimar","it":"Stimare"},{"es":"Estómago","it":"Stomaco"},{"es":"Estrella","it":"Stella"},{"es":"Estrecho","it":"Stretto"},{"es":"Estrés","it":"Stress"},{"es":"Estructura","it":"Struttura"},{"es":"Estudiar","it":"Studiare"},{"es":"Etapa","it":"Tappa / Fase"},{"es":"Eterno","it":"Eterno"},{"es":"Ética","it":"Etica"},{"es":"Europa","it":"Europa"},{"es":"Evaluar","it":"Valutare"},{"es":"Evaporar","it":"Evaporare"},{"es":"Evento","it":"Evento"},{"es":"Evidente","it":"Evidente"},{"es":"Evitar","it":"Evitare"},{"es":"Evolución","it":"Evoluzione"},{"es":"Exacto","it":"Esatto"},{"es":"Exagerar","it":"Esagerare"},{"es":"Examen","it":"Esame"},{"es":"Excelente","it":"Eccellente"},{"es":"Excepción","it":"Eccezione"},{"es":"Exceso","it":"Eccesso"},{"es":"Excluir","it":"Escludere"},{"es":"Exclusivo","it":"Esclusivo"},{"es":"Excusa","it":"Scusa"},{"es":"Exigente","it":"Esigente"},{"es":"Exigir","it":"Esigere"},{"es":"Exiliar","it":"Esiliare"},{"es":"Existir","it":"Esistere"},{"es":"Éxito","it":"Successo"},{"es":"Expandir","it":"Espandere"},{"es":"Expectativa","it":"Aspettativa"},{"es":"Experiencia","it":"Esperienza"},{"es":"Experto","it":"Esperto"},{"es":"Explicar","it":"Spiegare"},{"es":"Explorar","it":"Esplorare"},{"es":"Explosión","it":"Esplosione"},{"es":"Exportar","it":"Esportare"},{"es":"Exposición","it":"Esposizione"},{"es":"Expresar","it":"Esprimere"},{"es":"Extender","it":"Estendere"},{"es":"Exterior","it":"Esterno"},{"es":"Extra","it":"Extra"},{"es":"Extraer","it":"Estrarre"},{"es":"Extranjero","it":"Straniero"},{"es":"Extraño","it":"Strano"},{"es":"Extremo","it":"Estremo"},{"es":"Fábrica","it":"Fabbrica"},{"es":"Fabricar","it":"Fabbricare"},{"es":"Fabuloso","it":"Favoloso"},{"es":"Fachada","it":"Facciata"},{"es":"Fácil","it":"Facile"},{"es":"Facilidad","it":"Facilità"},{"es":"Factura","it":"Fattura"},{"es":"Facultad","it":"Facoltà"},{"es":"Falda","it":"Gonna"},{"es":"Falso","it":"Falso"},{"es":"Falta","it":"Mancanza / Errore"},{"es":"Faltar","it":"Mancare"},{"es":"Fama","it":"Fama"},{"es":"Familia","it":"Famiglia"},{"es":"Familiar","it":"Familiare"},{"es":"Famoso","it":"Famoso"},{"es":"Fantasía","it":"Fantasia"},{"es":"Fantasma","it":"Fantasma"},{"es":"Fantástico","it":"Fantastico"},{"es":"Faro","it":"Faro"},{"es":"Fase","it":"Fase"},{"es":"Fastidiar","it":"Infastidire"},{"es":"Fatal","it":"Fatale / Pessimo"},{"es":"Fatiga","it":"Fatica"},{"es":"Favor","it":"Favore"},{"es":"Favorable","it":"Favorevole"},{"es":"Favorito","it":"Preferito"},{"es":"Fe","it":"Fede"},{"es":"Febrero","it":"Febbraio"},{"es":"Fecha","it":"Data"},{"es":"Felicidad","it":"Felicità"},{"es":"Feliz","it":"Felice"},{"es":"Femenino","it":"Femminile"},{"es":"Feo","it":"Brutto"},{"es":"Feria","it":"Fiera"},{"es":"Feroz","it":"Feroce"},{"es":"Ferrocarril","it":"Ferrovia"},{"es":"Festejar","it":"Festeggiare"},{"es":"Festival","it":"Festival"},{"es":"Fiar","it":"Fidarsi / Fare credito"},{"es":"Fiebre","it":"Febbre"},{"es":"Fiel","it":"Fedele"},{"es":"Fiera","it":"Fiera (Animale feroce)"},{"es":"Fiesta","it":"Festa"},{"es":"Figura","it":"Figura"},{"es":"Fijar","it":"Fissare"},{"es":"Fila","it":"Fila"},{"es":"Filosofía","it":"Filosofia"},{"es":"Fin","it":"Fine"},{"es":"Final","it":"Finale"},{"es":"Finca","it":"Tenuta / Proprietà"},{"es":"Fino","it":"Fino / Sottile"},{"es":"Firma","it":"Firma"},{"es":"Firmar","it":"Firmare"},{"es":"Firme","it":"Fermo / Stabile"},{"es":"Física","it":"Fisica"},{"es":"Físico","it":"Fisico"},{"es":"Flaco","it":"Magro"},{"es":"Flecha","it":"Freccia"},{"es":"Flojo","it":"Lento / Pigro"},{"es":"Flor","it":"Fiore"},{"es":"Flotar","it":"Galleggiare"},{"es":"Fluir","it":"Fluire"},{"es":"Foco","it":"Fuoco (Luce/Centro)"},{"es":"Fomentar","it":"Promuovere / Incoraggiare"},{"es":"Fondo","it":"Fondo"},{"es":"Forma","it":"Forma"},{"es":"Formar","it":"Formare"},{"es":"Fórmula","it":"Formula"},{"es":"Foro","it":"Foro"},{"es":"Fortaleza","it":"Forza / Fortezza"},{"es":"Fortuna","it":"Fortuna"},{"es":"Forzar","it":"Forzare"},{"es":"Fotografía","it":"Fotografia"},{"es":"Fracaso","it":"Fallimento"},{"es":"Frágil","it":"Fragile"},{"es":"Francés","it":"Francese"},{"es":"Franco","it":"Franco / Sincero"},{"es":"Frase","it":"Frase"},{"es":"Frecuencia","it":"Frequenza"},{"es":"Frenar","it":"Frenare"},{"es":"Frente","it":"Fronte"},{"es":"Fresco","it":"Fresco"},{"es":"Frío","it":"Freddo"},{"es":"Frontera","it":"Frontiera"},{"es":"Frotar","it":"Strofinare"},{"es":"Fruta","it":"Frutta"},{"es":"Fruto","it":"Frutto"},{"es":"Fuego","it":"Fuoco"},{"es":"Fuente","it":"Fonte / Fontana"},{"es":"Fuerte","it":"Forte"},{"es":"Fuerza","it":"Forza"},{"es":"Fuga","it":"Fuga"},{"es":"Fumar","it":"Fumare"},{"es":"Función","it":"Funzione"},{"es":"Funcionar","it":"Funzionare"},{"es":"Fundación","it":"Fondazione"},{"es":"Fundar","it":"Fondare"},{"es":"Furia","it":"Furia"},{"es":"Fútbol","it":"Calcio"},{"es":"Futuro","it":"Futuro"},{"es":"Gafas","it":"Occhiali"},{"es":"Ganar","it":"Guadagnare / Vincere"},{"es":"Garantía","it":"Garanzia"},{"es":"Garantizar","it":"Garantire"},{"es":"Garganta","it":"Gola"},{"es":"Gas","it":"Gas"},{"es":"Gasolina","it":"Benzina"},{"es":"Gastar","it":"Spendere"},{"es":"Gato","it":"Gatto"},{"es":"Generación","it":"Generazione"},{"es":"General","it":"Generale"},{"es":"Género","it":"Genere"},{"es":"Generoso","it":"Generoso"},{"es":"Genial","it":"Geniale"},{"es":"Genio","it":"Genio"},{"es":"Gente","it":"Gente"},{"es":"Gesto","it":"Gesto"},{"es":"Gestionar","it":"Gestire"},{"es":"Gigante","it":"Gigante"},{"es":"Gimnasio","it":"Palestra"},{"es":"Girar","it":"Girare"},{"es":"Globo","it":"Palloncino / Globo"},{"es":"Gloria","it":"Gloria"},{"es":"Gobernar","it":"Governare"},{"es":"Gobierno","it":"Governo"},{"es":"Gol","it":"Gol"},{"es":"Golpe","it":"Colpo"},{"es":"Golpear","it":"Colpire"},{"es":"Goma","it":"Gomma"},{"es":"Gordo","it":"Grasso"},{"es":"Gorra","it":"Cappellino"},{"es":"Gota","it":"Goccia"},{"es":"Gozar","it":"Godere"},{"es":"Gracia","it":"Grazia / Simpatia"},{"es":"Gracias","it":"Grazie"},{"es":"Grado","it":"Grado"},{"es":"Gradual","it":"Graduale"},{"es":"Gran","it":"Grande"},{"es":"Grande","it":"Grande"},{"es":"Grasa","it":"Grasso"},{"es":"Gratis","it":"Gratis"},{"es":"Grave","it":"Grave"},{"es":"Gritar","it":"Gridare"},{"es":"Grito","it":"Grido"},{"es":"Grosor","it":"Spessore"},{"es":"Grupo","it":"Gruppo"},{"es":"Guante","it":"Guanto"},{"es":"Guapo","it":"Bello"},{"es":"Guardar","it":"Conservare / Salvare"},{"es":"Guardia","it":"Guardia"},{"es":"Guerra","it":"Guerra"},{"es":"Guía","it":"Guida"},{"es":"Guiar","it":"Guidare"},{"es":"Guitarra","it":"Chitarra"},{"es":"Gustar","it":"Piacere"},{"es":"Gusto","it":"Gusto"},{"es":"Haber","it":"Avere (ausiliare)"},{"es":"Hábil","it":"Abile"},{"es":"Habilidad","it":"Abilità"},{"es":"Habitación","it":"Stanza"},{"es":"Habitante","it":"Abitante"},{"es":"Hábito","it":"Abitudine"},{"es":"Hablar","it":"Parlare"},{"es":"Hacer","it":"Fare"},{"es":"Hacia","it":"Verso"},{"es":"Hada","it":"Fata"},{"es":"Hallar","it":"Trovare"},{"es":"Hambre","it":"Fame"},{"es":"Harina","it":"Farina"},{"es":"Harto","it":"Stufo"},{"es":"Hasta","it":"Fino a"},{"es":"Hazaña","it":"Impresa"},{"es":"Helado","it":"Gelato"},{"es":"Hembra","it":"Femmina"},{"es":"Herencia","it":"Eredità"},{"es":"Herida","it":"Ferita"},{"es":"Herir","it":"Ferire"},{"es":"Hermano","it":"Fratello"},{"es":"Hermoso","it":"Bellissimo"},{"es":"Héroe","it":"Eroe"},{"es":"Hervir","it":"Bollir"},{"es":"Hielo","it":"Ghiaccio"},{"es":"Hierba","it":"Erba"},{"es":"Hierro","it":"Ferro"},{"es":"Hígado","it":"Fegato"},{"es":"Hijo","it":"Figlio"},{"es":"Hilo","it":"Filo"},{"es":"Himno","it":"Inno"},{"es":"Historia","it":"Storia"},{"es":"Hito","it":"Pietra miliare / Traguardo"},{"es":"Hogar","it":"Focolare / Casa"},{"es":"Hoja","it":"Foglia / Foglio"},{"es":"Hola","it":"Ciao"},{"es":"Hombre","it":"Uomo"},{"es":"Hombro","it":"Spalla"},{"es":"Homenaje","it":"Omaggio"},{"es":"Hondo","it":"Profondo"},{"es":"Honesto","it":"Onesto"},{"es":"Honor","it":"Onore"},{"es":"Hora","it":"Ora"},{"es":"Horario","it":"Orario"},{"es":"Horizonte","it":"Orizzonte"},{"es":"Hormiga","it":"Formica"},{"es":"Horno","it":"Forno"},{"es":"Hospital","it":"Ospedale"},{"es":"Hotel","it":"Hotel"},{"es":"Hoy","it":"Oggi"},{"es":"Hueco","it":"Buco / Vuoto"},{"es":"Huella","it":"Impronta"},{"es":"Huérfano","it":"Orfano"},{"es":"Huerto","it":"Orto"},{"es":"Hueso","it":"Osso"},{"es":"Huevo","it":"Uovo"},{"es":"Huir","it":"Fuggire"},{"es":"Humanidad","it":"Umanità"},{"es":"Humano","it":"Umano"},{"es":"Humedad","it":"Umidità"},{"es":"Húmedo","it":"Umido"},{"es":"Humildad","it":"Umiltà"},{"es":"Humilde","it":"Umile"},{"es":"Humo","it":"Fumo"},{"es":"Humor","it":"Umore"},{"es":"Hundir","it":"Affondare"},{"es":"Huracán","it":"Uragano"},{"es":"Ida","it":"Andata"},{"es":"Idea","it":"Idea"},{"es":"Ideal","it":"Ideale"},{"es":"Identidad","it":"Identità"},{"es":"Identificar","it":"Identificare"},{"es":"Idioma","it":"Lingua"},{"es":"Idiota","it":"Idiota"},{"es":"Iglesia","it":"Chiesa"},{"es":"Ignorar","it":"Ignorare"},{"es":"Igual","it":"Uguale"},{"es":"Igualdad","it":"Uguaglianza"},{"es":"Ilegal","it":"Illegale"},{"es":"Iluminar","it":"Illuminare"},{"es":"Ilusión","it":"Illusione / Speranza"},{"es":"Imagen","it":"Immagine"},{"es":"Imaginación","it":"Immaginazione"},{"es":"Imaginar","it":"Immaginare"},{"es":"Imbécil","it":"Imbecille"},{"es":"Imitar","it":"Imitare"},{"es":"Impacto","it":"Impatto"},{"es":"Impar","it":"Dispari"},{"es":"Imparable","it":"Inarrestabile"},{"es":"Impartir","it":"Impartire"},{"es":"Impedir","it":"Impedire"},{"es":"Imperio","it":"Impero"},{"es":"Implicar","it":"Implicare"},{"es":"Imponer","it":"Imporre"},{"es":"Importancia","it":"Importanza"},{"es":"Importante","it":"Importante"},{"es":"Importar","it":"Importare (anche nel senso di \"stare a cuore\")"},{"es":"Imposible","it":"Impossibile"},{"es":"Imprenta","it":"Stampa / Tipografia"},{"es":"Imprescindible","it":"Indispensabile"},{"es":"Impresión","it":"Impressione"},{"es":"Impreso","it":"Stampato"},{"es":"Impuesto","it":"Tassa"},{"es":"Impulso","it":"Impulso"},{"es":"Inaugurar","it":"Inaugurare"},{"es":"Incapaz","it":"Incapace"},{"es":"Incendio","it":"Incendio"},{"es":"Incentivar","it":"Incentivare"},{"es":"Incidente","it":"Incidente"},{"es":"Inclinar","it":"Inclinare"},{"es":"Incluir","it":"Includere"},{"es":"Incluso","it":"Perfino"},{"es":"Incómodo","it":"Scomodo"},{"es":"Inconsciente","it":"Incosciente"},{"es":"Incorporar","it":"Incorporare"},{"es":"Increíble","it":"Incredibile"},{"es":"Incumplir","it":"Non adempiere"},{"es":"Indagar","it":"Indagare"},{"es":"Independencia","it":"Indipendenza"},{"es":"Indicar","it":"Indicare"},{"es":"Índice","it":"Indice"},{"es":"Indiferente","it":"Indifferente"},{"es":"Individuo","it":"Individuo"},{"es":"Industria","it":"Industria"},{"es":"Inédito","it":"Inedito"},{"es":"Inevitable","it":"Inevitabile"},{"es":"Infancia","it":"Infanzia"},{"es":"Inferior","it":"Inferiore"},{"es":"Infierno","it":"Inferno"},{"es":"Infinito","it":"Infinito"},{"es":"Influencia","it":"Influenza"},{"es":"Influir","it":"Influire"},{"es":"Información","it":"Informazione"},{"es":"Informar","it":"Informare"},{"es":"Informe","it":"Rapporto / Relazione"},{"es":"Ingeniero","it":"Ingegnere"},{"es":"Ingenio","it":"Ingegno"},{"es":"Inglés","it":"Inglese"},{"es":"Ingresar","it":"Ingredire / Entrare"},{"es":"Ingresos","it":"Entrate / Reddito"},{"es":"Inicial","it":"Iniziale"},{"es":"Iniciar","it":"Iniziare"},{"es":"Iniciativa","it":"Iniziativa"},{"es":"Inmenso","it":"Immenso"},{"es":"Inmigrante","it":"Immigrato"},{"es":"Inocente","it":"Innocente"},{"es":"Inquietud","it":"Inquietudine"},{"es":"Inscribir","it":"Iscrivere"},{"es":"Insecto","it":"Insetto"},{"es":"Inseguro","it":"Insicuro"},{"es":"Insertar","it":"Inserire"},{"es":"Insistir","it":"Insistere"},{"es":"Insomnio","it":"Insonnia"},{"es":"Inspector","it":"Ispettore"},{"es":"Instalar","it":"Installare"},{"es":"Instante","it":"Istante"},{"es":"Instinto","it":"Istinto"},{"es":"Institución","it":"Istituzione"},{"es":"Instituto","it":"Istituto / Scuola superiore"},{"es":"Instrucción","it":"Istruzione"},{"es":"Instrumento","it":"Strumento"},{"es":"Integrar","it":"Integrare"},{"es":"Inteligencia","it":"Intelligenza"},{"es":"Inteligente","it":"Intelligente"},{"es":"Intención","it":"Intenzione"},{"es":"Intentar","it":"Tentare"},{"es":"Intento","it":"Tentativo"},{"es":"Intercambio","it":"Scambio"},{"es":"Interés","it":"Interesse"},{"es":"Interesante","it":"Interessante"},{"es":"Interior","it":"Interno"},{"es":"Internacional","it":"Internazionale"},{"es":"Interno","it":"Interno"},{"es":"Interpretar","it":"Interpretare"},{"es":"Interrumpir","it":"Interrompere"},{"es":"Intervalo","it":"Intervallo"},{"es":"Intervenir","it":"Intervenire"},{"es":"Íntimo","it":"Intimo"},{"es":"Introducir","it":"Introdurre"},{"es":"Inundación","it":"Inondazione"},{"es":"Inútil","it":"Inutile"},{"es":"Invadir","it":"Invadere"},{"es":"Inventar","it":"Inventare"},{"es":"Invento","it":"Invenzione"},{"es":"Invernadero","it":"Serra"},{"es":"Inversión","it":"Investimento"},{"es":"Invertir","it":"Investire"},{"es":"Invierno","it":"Inverno"},{"es":"Invisible","it":"Invisibile"},{"es":"Invitar","it":"Invitare"},{"es":"Involucrar","it":"Coinvolgere"},{"es":"Ir","it":"Andare"},{"es":"Ira","it":"Ira"},{"es":"Irónico","it":"Ironico"},{"es":"Irregular","it":"Irregolare"},{"es":"Isla","it":"Isola"},{"es":"Izquierdo","it":"Sinistro"},{"es":"Jabón","it":"Sapone"},{"es":"Jamás","it":"Giammai"},{"es":"Jamón","it":"Prosciutto"},{"es":"Jardín","it":"Giardino"},{"es":"Jaula","it":"Gabbia"},{"es":"Jefe","it":"Capo"},{"es":"Jerarquía","it":"Gerarchia"},{"es":"Jinete","it":"Cavaliere"},{"es":"Jornada","it":"Giornata"},{"es":"Joven","it":"Giovane"},{"es":"Joya","it":"Gioiello"},{"es":"Jubilación","it":"Pensione (ritiro)"},{"es":"Juego","it":"Gioco"},{"es":"Jueves","it":"Giovedì"},{"es":"Juez","it":"Giudice"},{"es":"Jugar","it":"Giocare"},{"es":"Jugo","it":"Succo"},{"es":"Juguete","it":"Giocattolo"},{"es":"Juicio","it":"Giudizio"},{"es":"Julio","it":"Luglio"},{"es":"Junio","it":"Giugno"},{"es":"Junta","it":"Giunta / Consiglio"},{"es":"Juntar","it":"Unire"},{"es":"Junto","it":"Insieme"},{"es":"Jurado","it":"Giuria"},{"es":"Jurar","it":"Giurare"},{"es":"Justicia","it":"Giustizia"},{"es":"Justificar","it":"Giustificare"},{"es":"Justo","it":"Giusto"},{"es":"Juventud","it":"Gioventù"},{"es":"Juzgar","it":"Giudicare"},{"es":"Kilo","it":"Chilo"},{"es":"Kilómetro","it":"Chilometro"},{"es":"Labor","it":"Lavoro / Opera"},{"es":"Laboratorio","it":"Laboratorio"},{"es":"Labio","it":"Labbro"},{"es":"Lado","it":"Lato"},{"es":"Ladrón","it":"Ladro"},{"es":"Lágrima","it":"Lacrima"},{"es":"Lamentar","it":"Dispiacersi"},{"es":"Lámpara","it":"Lampada"},{"es":"Lana","it":"Lana"},{"es":"Lanzar","it":"Lanciare"},{"es":"Lápiz","it":"Matita"},{"es":"Largo","it":"Lungo"},{"es":"Lástima","it":"Peccato / Compassione"},{"es":"Lata","it":"Lattina"},{"es":"Latido","it":"Battito"},{"es":"Lavar","it":"Lavare"},{"es":"Lazo","it":"Legame / Fiocco"},{"es":"Leal","it":"Leale"},{"es":"Lección","it":"Lezione"},{"es":"Lectura","it":"Lettura"},{"es":"Leche","it":"Latte"},{"es":"Lecho","it":"Letto (poetico/fiume)"},{"es":"Leer","it":"Leggere"},{"es":"Legado","it":"Eredità / Lascito"},{"es":"Legal","it":"Legale"},{"es":"Lejano","it":"Lontano"},{"es":"Lejos","it":"Lontano (avverbio)"},{"es":"Lengua","it":"Lingua"},{"es":"Lenguaje","it":"Linguaggio"},{"es":"Lento","it":"Lento"},{"es":"León","it":"Leone"},{"es":"Lesión","it":"Lesione"},{"es":"Letra","it":"Lettera (alfabeto/testo)"},{"es":"Levantar","it":"Alzare"},{"es":"Ley","it":"Legge"},{"es":"Leyenda","it":"Leggenda"},{"es":"Liberal","it":"Liberale"},{"es":"Libertad","it":"Libertà"},{"es":"Librar","it":"Liberare"},{"es":"Libre","it":"Libero"},{"es":"Libro","it":"Libro"},{"es":"Líder","it":"Leader"},{"es":"Liderar","it":"Guidare / Capeggiare"},{"es":"Lienzo","it":"Tela"},{"es":"Liga","it":"Lega"},{"es":"Ligero","it":"Leggero"},{"es":"Limitar","it":"Limitare"},{"es":"Límite","it":"Limite"},{"es":"Limpiar","it":"Pulire"},{"es":"Limpio","it":"Pulito"},{"es":"Lindo","it":"Bello / Carino"},{"es":"Línea","it":"Linea"},{"es":"Líquido","it":"Liquido"},{"es":"Liso","it":"Liscio"},{"es":"Lista","it":"Lista"},{"es":"Listo","it":"Pronto / Intelligente"},{"es":"Literatura","it":"Letteratura"},{"es":"Lobo","it":"Lupo"},{"es":"Loco","it":"Pazzo"},{"es":"Locura","it":"Pazzia"},{"es":"Lógica","it":"Logica"},{"es":"Lograr","it":"Riuscire / Ottenere"},{"es":"Logro","it":"Conquista / Traguardo"},{"es":"Lona","it":"Tela"},{"es":"Longitud","it":"Lunghezza"},{"es":"Loro","it":"Pappagallo"},{"es":"Lotería","it":"Lotteria"},{"es":"Lucha","it":"Lotta"},{"es":"Luchar","it":"Lottare"},{"es":"Lugar","it":"Luogo"},{"es":"Lujo","it":"Lusso"},{"es":"Luminoso","it":"Luminoso"},{"es":"Luna","it":"Luna"},{"es":"Lunes","it":"Lunedì"},{"es":"Luz","it":"Luce"},{"es":"Llama","it":"Fiamma / Lama"},{"es":"Llamar","it":"Chiamare"},{"es":"Llave","it":"Chiave"},{"es":"Llegar","it":"Arrivare"},{"es":"Llenar","it":"Riempire"},{"es":"Lleno","it":"Pieno"},{"es":"Llevar","it":"Portare (verso un luogo)"},{"es":"Llorar","it":"Piangere"},{"es":"Llover","it":"Piovere"},{"es":"Lluvia","it":"Pioggia"},{"es":"Madera","it":"Legno"},{"es":"Madre","it":"Madre"},{"es":"Madrugada","it":"Alba / Mattino presto"},{"es":"Maduro","it":"Maturo"},{"es":"Maestro","it":"Maestro"},{"es":"Magia","it":"Magia"},{"es":"Mágico","it":"Magico"},{"es":"Magnífico","it":"Magnifico"},{"es":"Maíz","it":"Mais"},{"es":"Mal","it":"Male"},{"es":"Maleta","it":"Valigia"},{"es":"Malo","it":"Cattivo / Brutto"},{"es":"Mancha","it":"Macchia"},{"es":"Mandar","it":"Mandare / Comandare"},{"es":"Mando","it":"Comando"},{"es":"Manejar","it":"Gestire / Guidare"},{"es":"Manga","it":"Manica"},{"es":"Mango","it":"Manico / Mango"},{"es":"Manía","it":"Mania"},{"es":"Manifestar","it":"Manifestare"},{"es":"Mano","it":"Mano"},{"es":"Manta","it":"Coperta"},{"es":"Mantener","it":"Mantenere"},{"es":"Mantequilla","it":"Burro"},{"es":"Manzana","it":"Mela"},{"es":"Mañana","it":"Mattina / Domani"},{"es":"Mapa","it":"Mappa"},{"es":"Máquina","it":"Macchina"},{"es":"Mar","it":"Mare"},{"es":"Maravilla","it":"Meraviglia"},{"es":"Marca","it":"Marca"},{"es":"Marcar","it":"Segnare / Comporre (numero)"},{"es":"Marco","it":"Cornice"},{"es":"Marea","it":"Marea"},{"es":"Margen","it":"Margine"},{"es":"Marido","it":"Marito"},{"es":"Marina","it":"Marina"},{"es":"Mariposa","it":"Farfalla"},{"es":"Marrón","it":"Marrone"},{"es":"Martes","it":"Martedì"},{"es":"Marzo","it":"Marzo"},{"es":"Más","it":"Più"},{"es":"Masa","it":"Massa / Impasto"},{"es":"Mascota","it":"Animale domestico"},{"es":"Matar","it":"Uccidere"},{"es":"Materia","it":"Materia"},{"es":"Material","it":"Materiale"},{"es":"Matiz","it":"Sfumatura"},{"es":"Matricula","it":"Targa / Immatricolazione"},{"es":"Matrimonio","it":"Matrimonio"},{"es":"Máximo","it":"Massimo"},{"es":"Mayo","it":"Maggio"},{"es":"Mayor","it":"Maggiore / Più grande"},{"es":"Mayoría","it":"Maggioranza"},{"es":"Mecanismo","it":"Meccanismo"},{"es":"Medalla","it":"Medaglia"},{"es":"Media","it":"Calza / Media"},{"es":"Medicamento","it":"Farmaco"},{"es":"Medicina","it":"Medicina"},{"es":"Médico","it":"Medico"},{"es":"Medida","it":"Misura"},{"es":"Medio","it":"Mezzo"},{"es":"Medir","it":"Misurare"},{"es":"Mejilla","it":"Guancia"},{"es":"Mejor","it":"Migliore"},{"es":"Mejorar","it":"Migliorare"},{"es":"Melodía","it":"Melodia"},{"es":"Memoria","it":"Memoria"},{"es":"Mencionar","it":"Menzionare"},{"es":"Menor","it":"Minore"},{"es":"Menos","it":"Meno"},{"es":"Mensaje","it":"Messaggio"},{"es":"Mente","it":"Mente"},{"es":"Mentira","it":"Bugia"},{"es":"Menú","it":"Menù"},{"es":"Mercado","it":"Mercato"},{"es":"Merecer","it":"Meritare"},{"es":"Mérito","it":"Merito"},{"es":"Mes","it":"Mese"},{"es":"Mesa","it":"Tavolo"},{"es":"Meta","it":"Meta / Traguardo"},{"es":"Metal","it":"Metallo"},{"es":"Meter","it":"Infilare / Mettere dentro"},{"es":"Método","it":"Metodo"},{"es":"Metro","it":"Metro"},{"es":"Mezcla","it":"Miscela"},{"es":"Mezclar","it":"Mescolare"},{"es":"Miedo","it":"Paura"},{"es":"Miel","it":"Miele"},{"es":"Miembro","it":"Membro"},{"es":"Mientras","it":"Mentre"},{"es":"Miércoles","it":"Mercoledì"},{"es":"Mil","it":"Mille"},{"es":"Milagro","it":"Miracolo"},{"es":"Militar","it":"Militare"},{"es":"Millón","it":"Milione"},{"es":"Mina","it":"Miniera"},{"es":"Mineral","it":"Minerale"},{"es":"Mínimo","it":"Minimo"},{"es":"Ministerio","it":"Ministero"},{"es":"Ministro","it":"Ministro"},{"es":"Minuto","it":"Minuto"},{"es":"Mirada","it":"Sguardo"},{"es":"Mirar","it":"Guardare"},{"es":"Miseria","it":"Miseria"},{"es":"Misión","it":"Missione"},{"es":"Mismo","it":"Stesso"},{"es":"Mitad","it":"Metà"},{"es":"Mito","it":"Mito"},{"es":"Mochila","it":"Zaino"},{"es":"Moda","it":"Moda"},{"es":"Modelo","it":"Modello"},{"es":"Moderno","it":"Moderno"},{"es":"Modo","it":"Modo"},{"es":"Mojar","it":"Bagnare"},{"es":"Molde","it":"Stampo"},{"es":"Molestar","it":"Infastidire"},{"es":"Molestia","it":"Fastidio"},{"es":"Momento","it":"Momento"},{"es":"Moneda","it":"Moneta"},{"es":"Monitor","it":"Monitor"},{"es":"Mono","it":"Scimmia / Carino (Spagna)"},{"es":"Montaña","it":"Montagna"},{"es":"Montar","it":"Montare"},{"es":"Monte","it":"Monte"},{"es":"Moral","it":"Morale"},{"es":"Morder","it":"Mordere"},{"es":"Moreno","it":"Bruno / Moro"},{"es":"Morir","it":"Morire"},{"es":"Mosca","it":"Mosca"},{"es":"Mostrar","it":"Mostrare"},{"es":"Motivo","it":"Motivo"},{"es":"Motivación","it":"Motivazione"},{"es":"Motor","it":"Motore"},{"es":"Mover","it":"Muovere"},{"es":"Movimiento","it":"Movimento"},{"es":"Muchacho","it":"Ragazzo"},{"es":"Mucho","it":"Molto"},{"es":"Mueble","it":"Mobile"},{"es":"Muela","it":"Dente del giudizio / Molare"},{"es":"Muerte","it":"Morte"},{"es":"Muestra","it":"Campione / Mostra"},{"es":"Mujer","it":"Donna"},{"es":"Multa","it":"Multa"},{"es":"Múltiple","it":"Multiplo"},{"es":"Mundo","it":"Mondo"},{"es":"Muñeca","it":"Polso / Bambola"},{"es":"Murmurar","it":"Mormorare"},{"es":"Muro","it":"Muro"},{"es":"Músculo","it":"Muscolo"},{"es":"Museo","it":"Museo"},{"es":"Música","it":"Musica"},{"es":"Mutuo","it":"Reciproco"},{"es":"Muy","it":"Molto (avverbio)"},{"es":"Nacer","it":"Nascere"},{"es":"Nación","it":"Nazione"},{"es":"Nacional","it":"Nazionale"},{"es":"Nada","it":"Niente"},{"es":"Nadar","it":"Nuotare"},{"es":"Nadie","it":"Nessuno"},{"es":"Nariz","it":"Naso"},{"es":"Narrar","it":"Narrare"},{"es":"Natural","it":"Naturale"},{"es":"Naturaleza","it":"Natura"},{"es":"Nave","it":"Nave / Capannone"},{"es":"Navegar","it":"Navigare"},{"es":"Navidad","it":"Natale"},{"es":"Necesario","it":"Necessario"},{"es":"Necesidad","it":"Necessità"},{"es":"Necesitar","it":"Necessitare"},{"es":"Negar","it":"Negare"},{"es":"Negativo","it":"Negativo"},{"es":"Negocio","it":"Affare / Negozio"},{"es":"Negro","it":"Nero"},{"es":"Nervio","it":"Nervo"},{"es":"Nervioso","it":"Nervoso"},{"es":"Neutral","it":"Neutrale"},{"es":"Nieve","it":"Neve"},{"es":"Ningún","it":"Nessun"},{"es":"Niño","it":"Bambino"},{"es":"Nivel","it":"Livello"},{"es":"Noble","it":"Nobile"},{"es":"Noche","it":"Notte"},{"es":"Nombre","it":"Nome"},{"es":"Norte","it":"Nord"},{"es":"Nota","it":"Nota / Voto"},{"es":"Notar","it":"Notare"},{"es":"Noticia","it":"Notizia"},{"es":"Novela","it":"Romanzo"},{"es":"Novedad","it":"Novità"},{"es":"Novio","it":"Fidanzato"},{"es":"Nube","it":"Nuvola"},{"es":"Nuca","it":"Nuca"},{"es":"Núcleo","it":"Nucleo"},{"es":"Nudo","it":"Nodo"},{"es":"Nuera","it":"Nuora"},{"es":"Nuestro","it":"Nostro"},{"es":"Nuevo","it":"Nuovo"},{"es":"Nuez","it":"Noce"},{"es":"Número","it":"Numero"},{"es":"Nunca","it":"Mai"},{"es":"Nutrir","it":"Nutrire"},{"es":"Oasis","it":"Oasi"},{"es":"Obedecer","it":"Ubbidire"},{"es":"Objetivo","it":"Obiettivo"},{"es":"Objeto","it":"Oggetto"},{"es":"Obligar","it":"Obbligare"},{"es":"Obra","it":"Opera / Cantiere"},{"es":"Obrero","it":"Operaio"},{"es":"Oscuro","it":"Oscuro"},{"es":"Observar","it":"Osservare"},{"es":"Obstáculo","it":"Ostacolo"},{"es":"Obtener","it":"Ottenere"},{"es":"Ocasión","it":"Occasione"},{"es":"Océano","it":"Oceano"},{"es":"Ocio","it":"Tempo libero"},{"es":"Ocultar","it":"Nascondere"},{"es":"Ocupar","it":"Occupare"},{"es":"Ocurrir","it":"Accadere"},{"es":"Odiar","it":"Odiare"},{"es":"Odio","it":"Odio"},{"es":"Oeste","it":"Ovest"},{"es":"Ofender","it":"Offendere"},{"es":"Oficial","it":"Ufficiale"},{"es":"Oficina","it":"Ufficio"},{"es":"Oficio","it":"Mestiere"},{"es":"Ofrecer","it":"Offrire"},{"es":"Oído","it":"Udito / Orecchio interno"},{"es":"Oír","it":"Sentire (udire)"},{"es":"Ojo","it":"Occhio"},{"es":"Ola","it":"Onda"},{"es":"Oler","it":"Odorare"},{"es":"Olfato","it":"Olfatto"},{"es":"Olvidar","it":"Dimenticare"},{"es":"Omitir","it":"Omettere"},{"es":"Opción","it":"Opzione"},{"es":"Operar","it":"Operare"},{"es":"Opinar","it":"Opinare / Pensare"},{"es":"Opinión","it":"Opinione"},{"es":"Oponer","it":"Opporre"},{"es":"Oportunidad","it":"Opportunità"},{"es":"Óptimo","it":"Ottimo"},{"es":"Orgullo","it":"Orgoglio"},{"es":"Origen","it":"Origine"},{"es":"Original","it":"Originale"},{"es":"Oro","it":"Oro"},{"es":"Oscuridad","it":"Oscurità"},{"es":"Oso","it":"Orso"},{"es":"Otoño","it":"Autunno"},{"es":"Otro","it":"Altro"},{"es":"Oveja","it":"Pecora"},{"es":"Óxido","it":"Ossido"},{"es":"Oxígeno","it":"Ossigeno"},{"es":"Oyente","it":"Ascoltatore / Uditore"},{"es":"Paciencia","it":"Pazienza"},{"es":"Paciente","it":"Paziente"},{"es":"Padre","it":"Padre"},{"es":"Pagar","it":"Pagare"},{"es":"Página","it":"Pagina"},{"es":"País","it":"Paese / Nazione"},{"es":"Pájaro","it":"Uccello"},{"es":"Palabra","it":"Parola"},{"es":"Palacio","it":"Palazzo"},{"es":"Palo","it":"Bastone"},{"es":"Pan","it":"Pane"},{"es":"Pantalón","it":"Pantaloni"},{"es":"Pañuelo","it":"Fazzoletto"},{"es":"Papel","it":"Carta / Foglio"},{"es":"Par","it":"Paio / Coppia"},{"es":"Para","it":"Per"},{"es":"Parar","it":"Fermare"},{"es":"Parque","it":"Parco"},{"es":"Parte","it":"Parte"},{"es":"Participar","it":"Partecipare"},{"es":"Particular","it":"Particolare"},{"es":"Partir","it":"Partire / Dividere"},{"es":"Pasado","it":"Passato"},{"es":"Pasar","it":"Passare"},{"es":"Pasajero","it":"Passeggero"},{"es":"Pasión","it":"Passione"},{"es":"Paso","it":"Passo"},{"es":"Pastel","it":"Torta / Dolce"},{"es":"Pastor","it":"Pastore"},{"es":"Pata","it":"Zampa"},{"es":"Patio","it":"Cortile"},{"es":"Patria","it":"Patria"},{"es":"Patrón","it":"Capo / Patrono / Modello"},{"es":"Pausa","it":"Pausa"},{"es":"Paz","it":"Pace"},{"es":"Pecho","it":"Petto"},{"es":"Pedazo","it":"Pezzo"},{"es":"Pedir","it":"Chiedere / Ordinare"},{"es":"Pegar","it":"Incollare / Picchiare"},{"es":"Peinar","it":"Pettinare"},{"es":"Peligro","it":"Pericolo"},{"es":"Pelo","it":"Capello / Pelo"},{"es":"Pelota","it":"Palla"},{"es":"Pena","it":"Pena / Dispiacere"},{"es":"Pensar","it":"Pensare"},{"es":"Peor","it":"Peggio"},{"es":"Pequeño","it":"Piccolo"},{"es":"Percibir","it":"Percepire"},{"es":"Perder","it":"Perdere"},{"es":"Perdón","it":"Perdono"},{"es":"Perfección","it":"Perfezione"},{"es":"Perfil","it":"Profilo"},{"es":"Perfume","it":"Profumo"},{"es":"Periódico","it":"Giornale / Quotidiano"},{"es":"Periodo","it":"Periodo"},{"es":"Permitir","it":"Permettere"},{"es":"Pero","it":"Ma"},{"es":"Perro","it":"Cane"},{"es":"Perseguir","it":"Inseguire / Perseguire"},{"es":"Persona","it":"Persona"},{"es":"Pertenecer","it":"Appartenere"},{"es":"Pesado","it":"Pesante"},{"es":"Pesar","it":"Pesare"},{"es":"Pescado","it":"Pesce (cucinato)"},{"es":"Peso","it":"Peso"},{"es":"Pestaña","it":"Ciglia"},{"es":"Petición","it":"Richiesta / Petizione"},{"es":"Pez","it":"Pesce (vivo)"},{"es":"Piano","it":"Pianoforte"},{"es":"Pie","it":"Piede"},{"es":"Pieza","it":"Pezzo / Stanza"},{"es":"Piel","it":"Pelle"},{"es":"Piedra","it":"Pietra"},{"es":"Pierna","it":"Gamba"},{"es":"Piloto","it":"Pilota"},{"es":"Pimienta","it":"Pepe"},{"es":"Pintar","it":"Dipingere"},{"es":"Pintura","it":"Pittura / Dipinto"},{"es":"Pinza","it":"Pinza"},{"es":"Piojo","it":"Pidocchio"},{"es":"Pipa","it":"Pipa"},{"es":"Pirata","it":"Pirata"},{"es":"Piso","it":"Piano / Appartamento"},{"es":"Pista","it":"Pista / Indizio"},{"es":"Placer","it":"Piacere"},{"es":"Plan","it":"Piano / Programma"},{"es":"Plana","it":"Pagina / Livello"},{"es":"Planta","it":"Pianta"},{"es":"Plátano","it":"Banana"},{"es":"Plato","it":"Piatto"},{"es":"Playa","it":"Spiaggia"},{"es":"Plaza","it":"Piazza"},{"es":"Plazo","it":"Scadenza / Termine"},{"es":"Plomo","it":"Piombo"},{"es":"Pluma","it":"Piuma / Penna"},{"es":"Pobre","it":"Povero"},{"es":"Poco","it":"Poco"},{"es":"Poder","it":"Potere"},{"es":"Poema","it":"Poema / Poesia"},{"es":"Poesía","it":"Poesia"},{"es":"Poeta","it":"Poeta"},{"es":"Polémica","it":"Polemica"},{"es":"Policía","it":"Polizia"},{"es":"Político","it":"Politico"},{"es":"Polvo","it":"Polvere"},{"es":"Pollo","it":"Pollo"},{"es":"Poner","it":"Mettere"},{"es":"Popular","it":"Popolare"},{"es":"Por","it":"Per / Da"},{"es":"Porcentaje","it":"Percentuale"},{"es":"Porción","it":"Porzione"},{"es":"Porque","it":"Perché"},{"es":"Portal","it":"Portone / Portale"},{"es":"Portarse","it":"Comportarsi"},{"es":"Posibilidad","it":"Possibilità"},{"es":"Posible","it":"Possibile"},{"es":"Posición","it":"Posizione"},{"es":"Positivo","it":"Positivo"},{"es":"Poseer","it":"Possedere"},{"es":"Postre","it":"Dolce / Dessert"},{"es":"Postura","it":"Postura / Atteggiamento"},{"es":"Potencia","it":"Potenza"},{"es":"Práctica","it":"Pratica"},{"es":"Precio","it":"Prezzo"},{"es":"Precioso","it":"Prezioso / Bellissimo"},{"es":"Preciso","it":"Preciso"},{"es":"Predecir","it":"Predire"},{"es":"Preferir","it":"Preferire"},{"es":"Pregunta","it":"Domanda"},{"es":"Preguntar","it":"Domandare"},{"es":"Premio","it":"Premio"},{"es":"Prenda","it":"Capo d'abbigliamento"},{"es":"Prensa","it":"Stampa"},{"es":"Preocupar","it":"Preoccupare"},{"es":"Preparar","it":"Preparare"},{"es":"Presencia","it":"Presenza"},{"es":"Presentar","it":"Presentare"},{"es":"Presente","it":"Presente"},{"es":"Preservar","it":"Preservare"},{"es":"Presidente","it":"Presidente"},{"es":"Presión","it":"Pressione"},{"es":"Preso","it":"Prigioniero / Detenuto"},{"es":"Prestar","it":"Prestare"},{"es":"Prestigio","it":"Prestigio"},{"es":"Presumir","it":"Vantarsi / Presumere"},{"es":"Pretender","it":"Pretendere / Aspirare"},{"es":"Pretexto","it":"Pretesto"},{"es":"Prevenir","it":"Prevenire"},{"es":"Prever","it":"Prevedere"},{"es":"Prueba","it":"Prova"},{"es":"Primavera","it":"Primavera"},{"es":"Primero","it":"Primo"},{"es":"Primo","it":"Cugino"},{"es":"Príncipe","it":"Principe"},{"es":"Principal","it":"Principale"},{"es":"Principio","it":"Principio / Inizio"},{"es":"Prisa","it":"Fretta"},{"es":"Prisión","it":"Prigione"},{"es":"Privado","it":"Privato"},{"es":"Privilegio","it":"Privilegio"},{"es":"Probable","it":"Probabile"},{"es":"Probar","it":"Provare"},{"es":"Problema","it":"Problema"},{"es":"Proceder","it":"Procedere"},{"es":"Proceso","it":"Processo"},{"es":"Proclamar","it":"Proclamare"},{"es":"Procurar","it":"Cercare di / Procurare"},{"es":"Producción","it":"Produzione"},{"es":"Producir","it":"Produrre"},{"es":"Producto","it":"Prodotto"},{"es":"Profesional","it":"Professionale"},{"es":"Profesor","it":"Professore"},{"es":"Profeta","it":"Profeta"},{"es":"Profundo","it":"Profondo"},{"es":"Programa","it":"Programma"},{"es":"Progresar","it":"Progredire"},{"es":"Progreso","it":"Progresso"},{"es":"Prohibir","it":"Proibire"},{"es":"Promesa","it":"Promessa"},{"es":"Prometer","it":"Promettere"},{"es":"Promover","it":"Promuovere"},{"es":"Pronto","it":"Presto"},{"es":"Pronunciar","it":"Pronunciare"},{"es":"Propaganda","it":"Propaganda"},{"es":"Proponer","it":"Proporre"},{"es":"Proporción","it":"Proporzione"},{"es":"Propósito","it":"Proposito / Scopo"},{"es":"Propuesta","it":"Proposta"},{"es":"Propio","it":"Proprio"},{"es":"Propiedad","it":"Proprietà"},{"es":"Propietario","it":"Proprietario"},{"es":"Proteger","it":"Proteggere"},{"es":"Protesta","it":"Protesta"},{"es":"Protestar","it":"Protestare"},{"es":"Provecho","it":"Profitto / Vantaggio"},{"es":"Proveedor","it":"Fornitore"},{"es":"Provenir","it":"Provenire"},{"es":"Provincia","it":"Provincia"},{"es":"Provocar","it":"Provocare"},{"es":"Próximo","it":"Prossimo"},{"es":"Proyecto","it":"Progetto"},{"es":"Prudente","it":"Prudente"},{"es":"Psicología","it":"Psicologia"},{"es":"Publicar","it":"Pubblicare"},{"es":"Público","it":"Pubblico"},{"es":"Pueblo","it":"Popolo / Paese (villaggio)"},{"es":"Puente","it":"Ponte"},{"es":"Puerta","it":"Porta"},{"es":"Puerto","it":"Porto"},{"es":"Pues","it":"Ebbene / Poiché"},{"es":"Puesto","it":"Posto / Luogo"},{"es":"Pulga","it":"Pulce"},{"es":"Pulmón","it":"Polmone"},{"es":"Pulpo","it":"Polpo"},{"es":"Pulso","it":"Polso"},{"es":"Punta","it":"Punta"},{"es":"Punto","it":"Punto"},{"es":"Puño","it":"Pugno"},{"es":"Puro","it":"Puro"},{"es":"Puré","it":"Purè"},{"es":"Que","it":"Che"},{"es":"Qué","it":"Cosa / Che (interrogativo)"},{"es":"Quebrantar","it":"Infrangere / Rompere"},{"es":"Quedar","it":"Rimanere / Incontrarsi"},{"es":"Queja","it":"Lamento / Reclamo"},{"es":"Quejar","it":"Lamentarsi"},{"es":"Quemar","it":"Bruciare"},{"es":"Querer","it":"Volere / Amare"},{"es":"Querido","it":"Caro / Amato"},{"es":"Queso","it":"Formaggio"},{"es":"Quien","it":"Chi"},{"es":"Quieto","it":"Fermo / Quieto"},{"es":"Química","it":"Chimica"},{"es":"Quitar","it":"Togliere"},{"es":"Quizá","it":"Forse"},{"es":"Rábano","it":"Ravanello"},{"es":"Rabia","it":"Rabbia"},{"es":"Rabo","it":"Coda"},{"es":"Racha","it":"Raffica / Periodo"},{"es":"Radical","it":"Radicale"},{"es":"Radio","it":"Radio"},{"es":"Raíz","it":"Radice"},{"es":"Rama","it":"Ramo"},{"es":"Ramillete","it":"Mazzo di fiori"},{"es":"Rampa","it":"Rampa"},{"es":"Rana","it":"Rana"},{"es":"Rango","it":"Rango"},{"es":"Rápido","it":"Rapido"},{"es":"Rapiña","it":"Rapina / Preda"},{"es":"Raro","it":"Raro / Strano"},{"es":"Rascar","it":"Grattare"},{"es":"Rasgo","it":"Tratto / Caratteristica"},{"es":"Rastro","it":"Traccia / Mercatino"},{"es":"Rata","it":"Topo"},{"es":"Rato","it":"Momento / Un po' di tempo"},{"es":"Ratón","it":"Topolino / Mouse"},{"es":"Raya","it":"Riga / Striscia"},{"es":"Rayo","it":"Fulmine / Raggio"},{"es":"Raza","it":"Razza"},{"es":"Razón","it":"Ragione"},{"es":"Reacción","it":"Reazione"},{"es":"Reaccionar","it":"Reagire"},{"es":"Real","it":"Reale"},{"es":"Realidad","it":"Realtà"},{"es":"Realizar","it":"Realizzare"},{"es":"Rebajar","it":"Abbassare / Scontare"},{"es":"Rebelde","it":"Ribelle"},{"es":"Rebaño","it":"Gregge"},{"es":"Recambio","it":"Ricambio"},{"es":"Recibir","it":"Ricevere"},{"es":"Reciente","it":"Recente"},{"es":"Receta","it":"Ricetta"},{"es":"Rechazar","it":"Rifiutare"},{"es":"Recoger","it":"Raccogliere"},{"es":"Recomendar","it":"Raccomandare"},{"es":"Recompensa","it":"Ricompensa"},{"es":"Reconocer","it":"Riconoscere"},{"es":"Recordar","it":"Ricordare"},{"es":"Recorrer","it":"Percorrere"},{"es":"Recortar","it":"Ritagliare"},{"es":"Recurso","it":"Risorsa"},{"es":"Red","it":"Rete"},{"es":"Redacción","it":"Redazione"},{"es":"Redondo","it":"Rotondo"},{"es":"Reducir","it":"Ridurre"},{"es":"Reemplazar","it":"Sostituire"},{"es":"Referir","it":"Riferire"},{"es":"Reflejar","it":"Riflettere"},{"es":"Reflejo","it":"Riflesso"},{"es":"Reforma","it":"Riforma"},{"es":"Reforzar","it":"Rinforzare"},{"es":"Refugio","it":"Rifugio"},{"es":"Regalar","it":"Regalare"},{"es":"Regalo","it":"Regalo"},{"es":"Regar","it":"Annaffiare"},{"es":"Régimen","it":"Regime"},{"es":"Región","it":"Regione"},{"es":"Registrar","it":"Registrare"},{"es":"Regla","it":"Regola / Righello"},{"es":"Regresar","it":"Ritornare"},{"es":"Regreso","it":"Ritorno"},{"es":"Regular","it":"Regolare"},{"es":"Reina","it":"Regina"},{"es":"Reino","it":"Regno"},{"es":"Reír","it":"Ridere"},{"es":"Relación","it":"Relazione"},{"es":"Relajar","it":"Rilassare"},{"es":"Relámpago","it":"Lampo"},{"es":"Relato","it":"Racconto"},{"es":"Relieve","it":"Rilievo"},{"es":"Religión","it":"Religione"},{"es":"Reloj","it":"Orologio"},{"es":"Remar","it":"Remare"},{"es":"Remedio","it":"Rimedio"},{"es":"Remitir","it":"Spedire / Rimandare"},{"es":"Rendir","it":"Rendere / Arrendersi"},{"es":"Renovar","it":"Rinnovare"},{"es":"Renta","it":"Reddito / Rendita"},{"es":"Renunciar","it":"Rinunciare"},{"es":"Reparar","it":"Riparare"},{"es":"Repartir","it":"Distribuire"},{"es":"Repasar","it":"Ripassare"},{"es":"Repetir","it":"Ripetere"},{"es":"Reposo","it":"Riposo"},{"es":"Representar","it":"Rappresentare"},{"es":"Reproche","it":"Rimprovero"},{"es":"República","it":"Repubblica"},{"es":"Reputación","it":"Reputazione"},{"es":"Requerir","it":"Richiedere"},{"es":"Resaltar","it":"Evidenziare"},{"es":"Reserva","it":"Riserva"},{"es":"Reservar","it":"Riservare"},{"es":"Residente","it":"Residente"},{"es":"Residuo","it":"Residuo / Rifiuto"},{"es":"Resistir","it":"Resistere"},{"es":"Resolución","it":"Risoluzione"},{"es":"Resolver","it":"Risolvere"},{"es":"Respaldo","it":"Schienale / Appoggio"},{"es":"Respetar","it":"Rispettare"},{"es":"Respeto","it":"Rispetto"},{"es":"Respirar","it":"Respirare"},{"es":"Responder","it":"Rispondere"},{"es":"Respuesta","it":"Risposta"},{"es":"Responsable","it":"Responsabile"},{"es":"Restar","it":"Sottrarre"},{"es":"Restaurante","it":"Ristorante"},{"es":"Resto","it":"Resto"},{"es":"Restringir","it":"Restringere"},{"es":"Resultado","it":"Risultato"},{"es":"Resultar","it":"Risultare"},{"es":"Resumen","it":"Riassunto"},{"es":"Resumir","it":"Riassumere"},{"es":"Retar","it":"Sfidare"},{"es":"Retirar","it":"Ritirare"},{"es":"Retiro","it":"Ritiro"},{"es":"Reto","it":"Sfida"},{"es":"Retorno","it":"Ritorno"},{"es":"Retrasar","it":"Ritardare"},{"es":"Retraso","it":"Ritardo"},{"es":"Retrato","it":"Ritratto"},{"es":"Reunión","it":"Riunione"},{"es":"Reunir","it":"Riunire"},{"es":"Revelar","it":"Rivelare"},{"es":"Revista","it":"Rivista"},{"es":"Revolución","it":"Rivoluzione"},{"es":"Rey","it":"Re"},{"es":"Rezar","it":"Pregare"},{"es":"Rico","it":"Ricco"},{"es":"Ridículo","it":"Ridicolo"},{"es":"Riego","it":"Irrigazione"},{"es":"Rienda","it":"Redine"},{"es":"Riesgo","it":"Rischio"},{"es":"Rifa","it":"Lotteria"},{"es":"Rígido","it":"Rigido"},{"es":"Rincón","it":"Angolo"},{"es":"Río","it":"Fiume"},{"es":"Riqueza","it":"Ricchezza"},{"es":"Risa","it":"Risata"},{"es":"Ritmo","it":"Ritmo"},{"es":"Rito","it":"Rito"},{"es":"Rival","it":"Rivale"},{"es":"Robar","it":"Rubare"},{"es":"Robo","it":"Furto"},{"es":"Robusto","it":"Robusto"},{"es":"Roca","it":"Roccia"},{"es":"Roce","it":"Sfregamento / Contatto"},{"es":"Rociar","it":"Spruzzare"},{"es":"Rodar","it":"Girare / Rotolare"},{"es":"Rodear","it":"Circondare"},{"es":"Rodilla","it":"Ginocchio"},{"es":"Rojo","it":"Rosso"},{"es":"Romance","it":"Idillio / Romanzo"},{"es":"Romper","it":"Rompere"},{"es":"Ropa","it":"Vestiti / Abbigliamento"},{"es":"Rosa","it":"Rosa"},{"es":"Rosca","it":"Filettatura / Ciambella"},{"es":"Rostro","it":"Viso / Volto"},{"es":"Roto","it":"Rotto"},{"es":"Rótulo","it":"Insegna / Cartello"},{"es":"Rubio","it":"Biondo"},{"es":"Rueda","it":"Ruota"},{"es":"Ruego","it":"Preghiera / Supplica"},{"es":"Ruido","it":"Rumore"},{"es":"Ruina","it":"Rovina"},{"es":"Rumbo","it":"Rotta / Direzione"},{"es":"Rumor","it":"Rumore / Voce"},{"es":"Ruptura","it":"Rottura"},{"es":"Ruta","it":"Percorso"},{"es":"Rutina","it":"Routine"},{"es":"Sábado","it":"Sabato"},{"es":"Saber","it":"Sapere"},{"es":"Sabiduría","it":"Saggezza"},{"es":"Sabio","it":"Saggio"},{"es":"Sabor","it":"Sapore"},{"es":"Sabotaje","it":"Sabotaggio"},{"es":"Saco","it":"Sacco / Giacca"},{"es":"Sacrificar","it":"Sacrificare"},{"es":"Sacrificio","it":"Sacrificio"},{"es":"Sacudir","it":"Scuotere"},{"es":"Sal","it":"Sale"},{"es":"Sala","it":"Sala"},{"es":"Salario","it":"Salario / Stipendio"},{"es":"Salida","it":"Uscita"},{"es":"Salir","it":"Uscire"},{"es":"Saliva","it":"Saliva"},{"es":"Salmón","it":"Salmone"},{"es":"Saltar","it":"Saltare"},{"es":"Salto","it":"Salto"},{"es":"Salud","it":"Salute"},{"es":"Saludar","it":"Salutare"},{"es":"Saludo","it":"Saluto"},{"es":"Salvar","it":"Salvare"},{"es":"Salvaje","it":"Selvaggio"},{"es":"Sanar","it":"Guarire"},{"es":"Sangre","it":"Sangue"},{"es":"Sano","it":"Sano"},{"es":"Santo","it":"Santo"},{"es":"Sapo","it":"Rospo"},{"es":"Saquear","it":"Saccheggiare"},{"es":"Sartén","it":"Padella"},{"es":"Satisfecho","it":"Soddisfatto"},{"es":"Secar","it":"Asciugare"},{"es":"Seco","it":"Secco"},{"es":"Sección","it":"Sezione"},{"es":"Secreto","it":"Segreto"},{"es":"Sector","it":"Settore"},{"es":"Secuencia","it":"Sequenza"},{"es":"Secuestrar","it":"Sequestrare"},{"es":"Secundario","it":"Secondario"},{"es":"Sed","it":"Sete"},{"es":"Seda","it":"Seta"},{"es":"Sede","it":"Sede"},{"es":"Seducir","it":"Sedurre"},{"es":"Seguimiento","it":"Inseguimento / Monitoraggio"},{"es":"Seguir","it":"Seguire"},{"es":"Según","it":"Secondo (preposizione)"},{"es":"Segundo","it":"Secondo (unità/ordine)"},{"es":"Seguridad","it":"Sicurezza"},{"es":"Seguro","it":"Sicuro"},{"es":"Seis","it":"Sei"},{"es":"Sello","it":"Timbro / Francobollo"},{"es":"Selva","it":"Selva / Foresta"},{"es":"Semana","it":"Settimana"},{"es":"Sembrar","it":"Seminare"},{"es":"Semejante","it":"Simile"},{"es":"Semilla","it":"Seme"},{"es":"Sencillo","it":"Semplice"},{"es":"Senda","it":"Sentiero"},{"es":"Seno","it":"Seno"},{"es":"Sensación","it":"Sensazione"},{"es":"Sensato","it":"Saggio / Sensato"},{"es":"Sensibilidad","it":"Sensibilità"},{"es":"Sensible","it":"Sensibile"},{"es":"Sentar","it":"Sedersi"},{"es":"Sentencia","it":"Sentenza"},{"es":"Sentido","it":"Senso"},{"es":"Sentimiento","it":"Sentimento"},{"es":"Sentir","it":"Sentire"},{"es":"Señal","it":"Segnale / Segno"},{"es":"Señalar","it":"Segnalare / Indicare"},{"es":"Señor","it":"Signore"},{"es":"Señora","it":"Signora"},{"es":"Separar","it":"Separare"},{"es":"Septiembre","it":"Settembre"},{"es":"Sepultura","it":"Sepoltura"},{"es":"Ser","it":"Essere"},{"es":"Serio","it":"Serio"},{"es":"Sermón","it":"Sermone"},{"es":"Serpiente","it":"Serpente"},{"es":"Servicio","it":"Servizio"},{"es":"Servir","it":"Servire"},{"es":"Sesión","it":"Sessione"},{"es":"Seta","it":"Fungo"},{"es":"Sexto","it":"Sesto"},{"es":"Sí","it":"Sì"},{"es":"Si","it":"Se"},{"es":"Siempre","it":"Sempre"},{"es":"Siglo","it":"Secolo"},{"es":"Significado","it":"Significato"},{"es":"Significar","it":"Significare"},{"es":"Signo","it":"Segno"},{"es":"Siguiente","it":"Seguente"},{"es":"Silbar","it":"Fischiare"},{"es":"Silbido","it":"Fischio"},{"es":"Silencio","it":"Silenzio"},{"es":"Silla","it":"Sedia"},{"es":"Sillón","it":"Poltrona"},{"es":"Símbolo","it":"Simbolo"},{"es":"Simpatía","it":"Simpatia"},{"es":"Simpático","it":"Simpatico"},{"es":"Simple","it":"Semplice"},{"es":"Simular","it":"Simulare"},{"es":"Sin","it":"Senza"},{"es":"Sincero","it":"Sincero"},{"es":"Sindicato","it":"Sindacato"},{"es":"Siniestro","it":"Sinistro"},{"es":"Sintonizar","it":"Sintonizzare"},{"es":"Síntoma","it":"Sintomo"},{"es":"Sirena","it":"Sirena"},{"es":"Sistema","it":"Sistema"},{"es":"Sitio","it":"Sito / Luogo"},{"es":"Situación","it":"Situazione"},{"es":"Situar","it":"Situare"},{"es":"Soberbia","it":"Superbia"},{"es":"Sobrar","it":"Avanzare / Essere di troppo"},{"es":"Sobre","it":"Busta / Sopra"},{"es":"Sobrevivir","it":"Sopravvivere"},{"es":"Sobrino","it":"Nipote (di zio)"},{"es":"Social","it":"Sociale"},{"es":"Sociedad","it":"Società"},{"es":"Socio","it":"Socio"},{"es":"Socorrer","it":"Soccorrere"},{"es":"Socorro","it":"Soccorso"},{"es":"Sofá","it":"Sofà / Divano"},{"es":"Sol","it":"Sole"},{"es":"Solar","it":"Solare / Terreno"},{"es":"Soldado","it":"Soldato"},{"es":"Soledad","it":"Solitudine"},{"es":"Solicitar","it":"Richiedere"},{"es":"Solicitud","it":"Richiesta"},{"es":"Sólido","it":"Solido"},{"es":"Solitario","it":"Solitario"},{"es":"Solo","it":"Solo"},{"es":"Sólo","it":"Solamente"},{"es":"Soltar","it":"Lasciare andare / Sciogliere"},{"es":"Solución","it":"Soluzione"},{"es":"Solventar","it":"Risolvere / Saldare"},{"es":"Sombra","it":"Ombra"},{"es":"Sombrero","it":"Cappello"},{"es":"Someter","it":"Sottomettere"},{"es":"Somos","it":"Siamo"},{"es":"Sonido","it":"Suono"},{"es":"Sonreír","it":"Sorridere"},{"es":"Sonrisa","it":"Sorriso"},{"es":"Soportar","it":"Sopportare"},{"es":"Sordo","it":"Sordo"},{"es":"Sorpresa","it":"Sorpresa"},{"es":"Sorprender","it":"Sorprendere"},{"es":"Sortear","it":"Sorteggiare / Evitare"},{"es":"Sorteo","it":"Sorteggio"},{"es":"Sospecha","it":"Sospetto"},{"es":"Sospechar","it":"Sospettare"},{"es":"Sostener","it":"Sostenere"},{"es":"Sótano","it":"Seminterrato / Cantina"},{"es":"Suave","it":"Morbido / Delicato"},{"es":"Subir","it":"Salire"},{"es":"Súbito","it":"Subito / Improvviso"},{"es":"Subrayar","it":"Sottolineare"},{"es":"Subsidio","it":"Sussidio"},{"es":"Subterráneo","it":"Sotterraneo"},{"es":"Suceder","it":"Succedere"},{"es":"Sucesión","it":"Successione"},{"es":"Suceso","it":"Avvenimento / Evento"},{"es":"Sucio","it":"Sporco"},{"es":"Sudor","it":"Sudore"},{"es":"Sueño","it":"Sogno / Sonno"},{"es":"Suela","it":"Suola"},{"es":"Suelo","it":"Suolo / Pavimento"},{"es":"Suelto","it":"Sciolto / Libero"},{"es":"Suegra","it":"Suocera"},{"es":"Suegro","it":"Suocero"},{"es":"Sufficiente","it":"Sufficiente"},{"es":"Sufrir","it":"Soffrire"},{"es":"Sugerir","it":"Suggerire"},{"es":"Sujetar","it":"Afferrare / Bloccare"},{"es":"Sujeto","it":"Soggetto"},{"es":"Suma","it":"Somma"},{"es":"Sumar","it":"Sommare"},{"es":"Sumergir","it":"Immergere"},{"es":"Suministrar","it":"Fornire"},{"es":"Suntuoso","it":"Suntuoso"},{"es":"Superar","it":"Superare"},{"es":"Superficie","it":"Superficie"},{"es":"Superior","it":"Superiore"},{"es":"Supervisar","it":"Supervisionare"},{"es":"Suplicar","it":"Supplicare"},{"es":"Suponer","it":"Supporre"},{"es":"Supremo","it":"Supremo"},{"es":"Sur","it":"Sud"},{"es":"Surgir","it":"Sorgere"},{"es":"Suscitar","it":"Suscitare"},{"es":"Sustancia","it":"Sostanza"},{"es":"Sustentar","it":"Sostenere"},{"es":"Sustituir","it":"Sostituire"},{"es":"Susto","it":"Spavento"},{"es":"Sutil","it":"Sottile"},{"es":"Tabaco","it":"Tabacco"},{"es":"Tabla","it":"Tavola / Tabella"},{"es":"Tablón","it":"Asse di legno"},{"es":"Tácito","it":"Tacito"},{"es":"Táctica","it":"Tattica"},{"es":"Tacto","it":"Tatto"},{"es":"Tajo","it":"Taglio / Lavoro"},{"es":"Tal","it":"Tale"},{"es":"Talento","it":"Talento"},{"es":"Talón","it":"Tallone / Assegno"},{"es":"Talla","it":"Taglia / Statura"},{"es":"Taller","it":"Officina / Laboratorio"},{"es":"Tamaño","it":"Dimensione"},{"es":"También","it":"Anche"},{"es":"Tambor","it":"Tamburo"},{"es":"Tampoco","it":"Neanche"},{"es":"Tan","it":"Tanto / Così"},{"es":"Tanto","it":"Tanto"},{"es":"Tapa","it":"Coperchio / Stuzzichino"},{"es":"Tapar","it":"Coprire"},{"es":"Tapete","it":"Tappetino"},{"es":"Tapón","it":"Tappo"},{"es":"Tardar","it":"Impiegarci tempo"},{"es":"Tarde","it":"Pomeriggio / Tardi"},{"es":"Tarea","it":"Compito / Lavoro"},{"es":"Tarifa","it":"Tariffa"},{"es":"Tarjeta","it":"Tessera / Carta"},{"es":"Tarta","it":"Torta"},{"es":"Taza","it":"Tazza"},{"es":"Te","it":"Ti"},{"es":"Té","it":"Tè"},{"es":"Teatro","it":"Teatro"},{"es":"Techo","it":"Tetto"},{"es":"Teclado","it":"Tastiera"},{"es":"Técnica","it":"Tecnica"},{"es":"Tejido","it":"Tessuto"},{"es":"Tejado","it":"Tetto"},{"es":"Tela","it":"Tela / Stoffa"},{"es":"Teléfono","it":"Telefono"},{"es":"Tema","it":"Tema / Argomento"},{"es":"Temblar","it":"Tremare"},{"es":"Temer","it":"Temere"},{"es":"Temor","it":"Timore"},{"es":"Temperatura","it":"Temperatura"},{"es":"Tempestad","it":"Tempesta"},{"es":"Templar","it":"Temprare / Mitigare"},{"es":"Templo","it":"Tempio"},{"es":"Temprano","it":"Presto / Mattiniero"},{"es":"Tenaz","it":"Tenace"},{"es":"Tender","it":"Tendere / Stendere"},{"es":"Tendencia","it":"Tendenza"},{"es":"Tenedor","it":"Forchetta"},{"es":"Tener","it":"Avere"},{"es":"Tensión","it":"Tensione"},{"es":"Tentación","it":"Tentazione"},{"es":"Teoría","it":"Teoria"},{"es":"Tercero","it":"Terzo"},{"es":"Terminar","it":"Terminare"},{"es":"Término","it":"Termine"},{"es":"Ternero","it":"Vitello"},{"es":"Terraza","it":"Terrazza"},{"es":"Terremoto","it":"Terremoto"},{"es":"Terreno","it":"Terreno"},{"es":"Terrible","it":"Terribile"},{"es":"Territorio","it":"Territorio"},{"es":"Terror","it":"Terrore"},{"es":"Tesis","it":"Tesi"},{"es":"Tesoro","it":"Tesoro"},{"es":"Testigo","it":"Testimone"},{"es":"Texto","it":"Testo"},{"es":"Tía","it":"Zia"},{"es":"Tibio","it":"Tiepido"},{"es":"Tiburón","it":"Squalo"},{"es":"Tiempo","it":"Tempo"},{"es":"Tienda","it":"Negozio / Tenda"},{"es":"Tierno","it":"Tenero"},{"es":"Tierra","it":"Terra"},{"es":"Tieso","it":"Rigido / Teso"},{"es":"Tigre","it":"Tigre"},{"es":"Tijeras","it":"Forbici"},{"es":"Timbre","it":"Campanello / Timbro"},{"es":"Tímido","it":"Timido"},{"es":"Tío","it":"Zio"},{"es":"Tinta","it":"Inchiostro"},{"es":"Tinte","it":"Tinta"},{"es":"Tinto","it":"Vino rosso"},{"es":"Tipo","it":"Tipo"},{"es":"Tirar","it":"Tirare / Buttare"},{"es":"Tirón","it":"Strappo"},{"es":"Título","it":"Titolo"},{"es":"Toalla","it":"Asciugamano"},{"es":"Tobillo","it":"Caviglia"},{"es":"Tocar","it":"Toccare / Suonare"},{"es":"Todavía","it":"Ancora"},{"es":"Todo","it":"Tutto"},{"es":"Toldo","it":"Tenda da sole"},{"es":"Tomar","it":"Prendere"},{"es":"Tomate","it":"Pomodoro"},{"es":"Tono","it":"Tono"},{"es":"Tonto","it":"Sciocco / Stupido"},{"es":"Topar","it":"Incontrare / Scontrarsi"},{"es":"Tope","it":"Limite / Blocco"},{"es":"Toro","it":"Toro"},{"es":"Tormenta","it":"Tempesta / Temporale"},{"es":"Torneo","it":"Torneo"},{"es":"Torpe","it":"Goffo / Maldestro"},{"es":"Torre","it":"Torre"},{"es":"Tortuga","it":"Tartaruga"},{"es":"Tos","it":"Tosse"},{"es":"Tosco","it":"Rozzo"},{"es":"Total","it":"Totale"},{"es":"Tóxico","it":"Tossico"},{"es":"Trabajar","it":"Lavorare"},{"es":"Trabajo","it":"Lavoro"},{"es":"Traducción","it":"Traduzione"},{"es":"Traducir","it":"Tradurre"},{"es":"Traer","it":"Portare (qua)"},{"es":"Tráfico","it":"Traffico"},{"es":"Tragedia","it":"Tragedia"},{"es":"Trago","it":"Sorseggio / Sorso"},{"es":"Traición","it":"Tradimento"},{"es":"Traicionar","it":"Tradire"},{"es":"Traje","it":"Abito / Vestito"},{"es":"Trampa","it":"Trappola"},{"es":"Tramo","it":"Tratto / Pezzo"},{"es":"Tranquilo","it":"Tranquillo"},{"es":"Transformar","it":"Trasformare"},{"es":"Transición","it":"Transizione"},{"es":"Transmitir","it":"Trasmettere"},{"es":"Transporte","it":"Trasporto"},{"es":"Trapo","it":"Straccio"},{"es":"Tras","it":"Dietro / Dopo"},{"es":"Tratar","it":"Trattare"},{"es":"Trato","it":"Tratto / Accordo"},{"es":"Travesura","it":"Monelleria / Birichinata"},{"es":"A través","it":"Attraverso"},{"es":"Trayecto","it":"Tragitto"},{"es":"Trepar","it":"Arrampicarsi"},{"es":"Tres","it":"Tre"},{"es":"Tribuna","it":"Tribuna"},{"es":"Tribunal","it":"Tribunale"},{"es":"Trigo","it":"Grano / Frumento"},{"es":"Triste","it":"Triste"},{"es":"Tristeza","it":"Tristezza"},{"es":"Triunfo","it":"Trionfo"},{"es":"Trofeo","it":"Trofeo"},{"es":"Trompa","it":"Tromba / Proboscide"},{"es":"Trono","it":"Trono"},{"es":"Tropa","it":"Truppa"},{"es":"Tropezar","it":"Inciampare"},{"es":"Trozo","it":"Pezzo"},{"es":"Truco","it":"Trucco"},{"es":"Trueno","it":"Tuono"},{"es":"Trueque","it":"Baratto"},{"es":"Tú","it":"Tu"},{"es":"Tu","it":"Tuo"},{"es":"Tubo","it":"Tubo"},{"es":"Tumba","it":"Tomba"},{"es":"Tumor","it":"Tumore"},{"es":"Túnel","it":"Tunnel"},{"es":"Tupido","it":"Fitto / Denso"},{"es":"Turismo","it":"Turismo"},{"es":"Turno","it":"Turno"},{"es":"Tutor","it":"Tutore"},{"es":"Tuerca","it":"Dado / Bullone"},{"es":"Ubicar","it":"Collocare"},{"es":"Último","it":"Ultimo"},{"es":"Un","it":"Un"},{"es":"Unidad","it":"Unità"},{"es":"Unido","it":"Unito"},{"es":"Unión","it":"Unione"},{"es":"Unir","it":"Unire"},{"es":"Universal","it":"Universale"},{"es":"Universidad","it":"Università"},{"es":"Universo","it":"Universo"},{"es":"Uno","it":"Uno"},{"es":"Uña","it":"Unghia"},{"es":"Urbano","it":"Urbano"},{"es":"Urgencia","it":"Urgenza"},{"es":"Urgente","it":"Urgente"},{"es":"Usar","it":"Usare"},{"es":"Uso","it":"Uso"},{"es":"Usuario","it":"Utente"},{"es":"Útil","it":"Utile"},{"es":"Utilizar","it":"Utilizzare"},{"es":"Uva","it":"Uva"},{"es":"Vaca","it":"Mucca"},{"es":"Vacación","it":"Vacanza"},{"es":"Vaciado","it":"Svuotamento"},{"es":"Vaciar","it":"Svuotare"},{"es":"Vacío","it":"Vuoto"},{"es":"Vacuna","it":"Vaccino"},{"es":"Vagar","it":"Vagare"},{"es":"Vago","it":"Pigro / Vago"},{"es":"Vagón","it":"Vagone"},{"es":"Vaina","it":"Guaina / Baccello"},{"es":"Valer","it":"Valere"},{"es":"Validez","it":"Validità"},{"es":"Válido","it":"Valido"},{"es":"Valiente","it":"Coraggioso"},{"es":"Valle","it":"Valle"},{"es":"Valor","it":"Valore"},{"es":"Valorar","it":"Valutare / Apprezzare"},{"es":"Válvula","it":"Valvola"},{"es":"Vanidad","it":"Vanità"},{"es":"Vano","it":"Vano"},{"es":"Vapor","it":"Vapore"},{"es":"Varón","it":"Maschio"},{"es":"Variar","it":"Variare"},{"es":"Variedad","it":"Varietà"},{"es":"Vario","it":"Vario"},{"es":"Vaso","it":"Bicchiere"},{"es":"Vástago","it":"Germoglio / Discendente"},{"es":"Vasto","it":"Vasto"},{"es":"Vecindario","it":"Vicinato"},{"es":"Vecino","it":"Vicino"},{"es":"Vega","it":"Pianura fertile"},{"es":"Vehículo","it":"Veicolo"},{"es":"Veinte","it":"Venti"},{"es":"Vejiga","it":"Vescica"},{"es":"Vela","it":"Candela / Vela"},{"es":"Velar","it":"Vegliare"},{"es":"Velocidad","it":"Velocità"},{"es":"Veloz","it":"Veloce"},{"es":"Vena","it":"Vena"},{"es":"Vencer","it":"Vincere"},{"es":"Vencimiento","it":"Scadenza"},{"es":"Venda","it":"Benda"},{"es":"Vendedor","it":"Venditore"},{"es":"Vender","it":"Vendere"},{"es":"Veneno","it":"Veleno"},{"es":"Vengarse","it":"Vendicarsi"},{"es":"Venganza","it":"Vendetta"},{"es":"Venir","it":"Venire"},{"es":"Ventaja","it":"Vantaggio"},{"es":"Ventana","it":"Finestra"},{"es":"Ventilador","it":"Ventilatore"},{"es":"Viento","it":"Vento"},{"es":"Vientre","it":"Ventre"},{"es":"Ver","it":"Vedere"},{"es":"Verano","it":"Estate"},{"es":"Verbal","it":"Verbale"},{"es":"Verdad","it":"Verità"},{"es":"Verdadero","it":"Vero"},{"es":"Verde","it":"Verde"},{"es":"Verdura","it":"Verdura"},{"es":"Verdugo","it":"Boia"},{"es":"Vergüenza","it":"Vergogna"},{"es":"Verificar","it":"Verificare"},{"es":"Versión","it":"Versione"},{"es":"Verso","it":"Verso"},{"es":"Vértebra","it":"Vertebra"},{"es":"Vértice","it":"Vertice"},{"es":"Vértigo","it":"Vertigine"},{"es":"Vestíbulo","it":"Atrio / Ingresso"},{"es":"Vestido","it":"Vestito"},{"es":"Vestir","it":"Vestire"},{"es":"Vez","it":"Volta"},{"es":"Viaje","it":"Viaggio"},{"es":"Viajar","it":"Viaggiare"},{"es":"Vía","it":"Via"},{"es":"Víbora","it":"Vipera"},{"es":"Vibrar","it":"Vibrare"},{"es":"Vicio","it":"Vizio"},{"es":"Víctima","it":"Vittima"},{"es":"Victoria","it":"Vittoria"},{"es":"Vida","it":"Vita"},{"es":"Vidrio","it":"Vetro"},{"es":"Viejo","it":"Vecchio"},{"es":"Viernes","it":"Venerdì"},{"es":"Viga","it":"Trave"},{"es":"Vigilar","it":"Vigilare"},{"es":"Vigor","it":"Vigore"},{"es":"Villa","it":"Villa / Paese"},{"es":"Vinagre","it":"Aceto"},{"es":"Vino","it":"Vino"},{"es":"Viña","it":"Vigna"},{"es":"Violación","it":"Violazione / Stupro"},{"es":"Violencia","it":"Violenza"},{"es":"Violento","it":"Violento"},{"es":"Virgen","it":"Vergine"},{"es":"Virtud","it":"Virtù"},{"es":"Virus","it":"Virus"},{"es":"Visión","it":"Visione"},{"es":"Visita","it":"Visita"},{"es":"Visitar","it":"Visitare"},{"es":"Víspera","it":"Vigilia"},{"es":"Vista","it":"Vista"},{"es":"Vistazo","it":"Sguardo / Occhiata"},{"es":"Visual","it":"Visuale"},{"es":"Vital","it":"Vitale"},{"es":"Vitrina","it":"Vetrina"},{"es":"Viudo","it":"Vedovo"},{"es":"Viva","it":"Viva"},{"es":"Vivir","it":"Vivere"},{"es":"Vivo","it":"Vivo"},{"es":"Vocabulario","it":"Vocabolario"},{"es":"Vocal","it":"Vocale"},{"es":"Vocación","it":"Vocazione"},{"es":"Volante","it":"Volante"},{"es":"Volar","it":"Volare"},{"es":"Volcán","it":"Vulcano"},{"es":"Volumen","it":"Volume"},{"es":"Voluntad","it":"Volontà"},{"es":"Volver","it":"Tornare"},{"es":"Vomitar","it":"Vomitare"},{"es":"Vómito","it":"Vomito"},{"es":"Vosotros","it":"Voi"},{"es":"Voto","it":"Voto"},{"es":"Voz","it":"Voce"},{"es":"Vuelo","it":"Volo"},{"es":"Vuelta","it":"Giro / Ritorno"},{"es":"Vuestro","it":"Vostro"},{"es":"Ya","it":"Già"},{"es":"Yacimiento","it":"Giacimento"},{"es":"Yate","it":"Yacht"},{"es":"Yegua","it":"Giumenta / Cavalla"},{"es":"Yema","it":"Tuorlo / Polpastrello"},{"es":"Yerno","it":"Genero"},{"es":"Yerro","it":"Errore"},{"es":"Yeyuno","it":"Digiuno (anatomia)"},{"es":"Yo","it":"Io"},{"es":"Yodo","it":"Iodio"},{"es":"Yugo","it":"Giogo"},{"es":"Yunque","it":"Incudine"},{"es":"Zafiro","it":"Zaffiro"},{"es":"Zaga","it":"Retrovie / Difesa"},{"es":"Zaguán","it":"Atrio / Ingresso"},{"es":"Zanahoria","it":"Carota"},{"es":"Zanja","it":"Fossato / Trincea"},{"es":"Zapato","it":"Scarpa"},{"es":"Zarpar","it":"Salpare"},{"es":"Zarza","it":"Rovo"},{"es":"Zodíaco","it":"Zodiaco"},{"es":"Zona","it":"Zona"},{"es":"Zorro","it":"Volpe"},{"es":"Zumo","it":"Succo"},{"es":"Zurdo","it":"Mancino"}];
+
+// ---------- State ----------
+let customWords = [];         // user-added {es,it} pairs, this device only until exported
+let VOCAB = BASE_VOCAB.slice();
+let mode = 'es-it';           // 'es-it' or 'it-es'
+let deckIndices = [];         // indices into VOCAB currently in play
+let pos = 0;                  // position within deckIndices
+let known = new Set();        // stable "es→it" keys marked known this session
+let flipped = false;
+let currentDeckMode = 'all';  // 'all' | 'unknown'
+let listFilter = 'all';
+
+function keyOf(entry){
+  return entry.es.trim().toLowerCase() + '→' + entry.it.trim().toLowerCase();
+}
+function isCustomIndex(i){
+  return i >= BASE_VOCAB.length;
+}
+function rebuildVocab(){
+  VOCAB = BASE_VOCAB.concat(customWords);
+  $('#totalWords').textContent = customWords.length
+    ? `${VOCAB.length} (${customWords.length} tue)`
+    : `${VOCAB.length}`;
+}
+
+// ---------- Local autosave (works once hosted at a real https:// address;
+// silently does nothing if the browser blocks storage, e.g. in a preview) ----------
+const LS_KNOWN = 'azulejo_known_v1', LS_CUSTOM = 'azulejo_custom_v1';
+function loadLocal(){
+  try{
+    const k = localStorage.getItem(LS_KNOWN);
+    if(k) known = new Set(JSON.parse(k));
+  }catch(e){}
+  try{
+    const c = localStorage.getItem(LS_CUSTOM);
+    if(c) customWords = JSON.parse(c);
+  }catch(e){}
+}
+function saveLocal(){
+  try{
+    localStorage.setItem(LS_KNOWN, JSON.stringify(Array.from(known)));
+    localStorage.setItem(LS_CUSTOM, JSON.stringify(customWords));
+  }catch(e){ /* storage unavailable here — export/import remains the fallback */ }
+}
+function storageAvailable(){
+  try{
+    const t = '__azulejo_test__';
+    localStorage.setItem(t, '1');
+    localStorage.removeItem(t);
+    return true;
+  }catch(e){ return false; }
+}
+
+const $ = (sel) => document.querySelector(sel);
+const card = $('#card');
+const frontWord = $('#frontWord'), backWord = $('#backWord');
+const frontTag = $('#frontTag'), backTag = $('#backTag');
+const deckCount = $('#deckCount'), progressFill = $('#progressFill');
+const knownCountEl = $('#knownCount'), deckLabel = $('#deckLabel');
+const toastEl = $('#toast');
+
+function shuffle(arr){
+  for(let i=arr.length-1;i>0;i--){
+    const j = Math.floor(Math.random()*(i+1));
+    [arr[i],arr[j]]=[arr[j],arr[i]];
+  }
+  return arr;
+}
+
+function buildDeck(kind){
+  currentDeckMode = kind;
+  let idx = VOCAB.map((_,i)=>i);
+  if(kind === 'unknown'){
+    idx = idx.filter(i => !known.has(keyOf(VOCAB[i])));
+    if(idx.length === 0){
+      showToast('Le hai imparate tutte! 🎉 Si riparte con il mazzo completo.');
+      idx = VOCAB.map((_,i)=>i);
+      currentDeckMode = 'all';
+    }
+  }
+  deckIndices = shuffle(idx);
+  pos = 0;
+  deckLabel.textContent = currentDeckMode === 'unknown' ? 'Da ripassare' : 'Tutte le parole';
+  render();
+}
+
+function currentEntry(){
+  return VOCAB[deckIndices[pos]];
+}
+
+function render(){
+  const entry = currentEntry();
+  flipped = false;
+  card.classList.remove('flipped','swipe-left','swipe-right');
+
+  const srcLang = mode === 'es-it' ? 'ES' : 'IT';
+  const dstLang = mode === 'es-it' ? 'IT' : 'ES';
+  const srcWord = mode === 'es-it' ? entry.es : entry.it;
+  const dstWord = mode === 'es-it' ? entry.it : entry.es;
+
+  frontTag.textContent = srcLang;
+  backTag.textContent = dstLang;
+  frontWord.textContent = srcWord;
+  backWord.textContent = dstWord;
+
+  deckCount.textContent = `${pos+1} / ${deckIndices.length}`;
+  progressFill.style.width = `${((pos+1)/deckIndices.length)*100}%`;
+  knownCountEl.textContent = `${known.size} imparate`;
+}
+
+function flip(){
+  flipped = !flipped;
+  card.classList.toggle('flipped', flipped);
+}
+
+function advance(dir, markKnown){
+  const idx = deckIndices[pos];
+  const k = keyOf(VOCAB[idx]);
+  if(markKnown === true) known.add(k);
+  if(markKnown === false) known.delete(k);
+  if(markKnown !== null) saveLocal();
+
+  card.classList.add(dir === 1 ? 'swipe-left' : 'swipe-right');
+  setTimeout(()=>{
+    if(dir === 1){
+      pos = (pos + 1) % deckIndices.length;
+    } else {
+      pos = (pos - 1 + deckIndices.length) % deckIndices.length;
+    }
+    render();
+  }, 260);
+}
+
+let toastTimer;
+function showToast(msg){
+  toastEl.textContent = msg;
+  toastEl.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=> toastEl.classList.remove('show'), 2200);
+}
+
+// ---------- Mode toggle ----------
+document.querySelectorAll('.mode-toggle button').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    document.querySelectorAll('.mode-toggle button').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    mode = btn.dataset.mode;
+    render();
+  });
+});
+
+// ---------- Card interactions ----------
+card.addEventListener('click', flip);
+
+let touchStartX = 0, touchStartY = 0, touching = false;
+card.addEventListener('touchstart', (e)=>{
+  touchStartX = e.touches[0].clientX;
+  touchStartY = e.touches[0].clientY;
+  touching = true;
+}, {passive:true});
+card.addEventListener('touchend', (e)=>{
+  if(!touching) return;
+  touching = false;
+  const dx = e.changedTouches[0].clientX - touchStartX;
+  const dy = e.changedTouches[0].clientY - touchStartY;
+  if(Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy)*1.5){
+    advance(dx < 0 ? 1 : -1, null);
+  }
+}, {passive:true});
+
+$('#prevBtn').addEventListener('click', ()=>advance(-1, null));
+$('#nextBtn').addEventListener('click', ()=>advance(1, null));
+$('#againBtn').addEventListener('click', ()=>advance(1, false));
+$('#knowBtn').addEventListener('click', ()=>advance(1, true));
+$('#shuffleBtn').addEventListener('click', ()=>{
+  shuffle(deckIndices);
+  pos = 0;
+  render();
+  showToast('Mazzo mescolato');
+});
+$('#resetBtn').addEventListener('click', ()=>{
+  buildDeck(currentDeckMode);
+  showToast('Si ricomincia da capo');
+});
+
+// keyboard support (for iPad w/ keyboard, or testing on desktop)
+document.addEventListener('keydown', (e)=>{
+  if(e.key === 'ArrowRight') advance(1, null);
+  else if(e.key === 'ArrowLeft') advance(-1, null);
+  else if(e.key === ' '){ e.preventDefault(); flip(); }
+});
+
+// ---------- Sheet (browse/settings) ----------
+const sheet = $('#sheet'), sheetBackdrop = $('#sheetBackdrop');
+function openSheet(){
+  renderList();
+  sheet.classList.add('open');
+  sheetBackdrop.classList.add('open');
+}
+function closeSheet(){
+  sheet.classList.remove('open');
+  sheetBackdrop.classList.remove('open');
+}
+$('#menuBtn').addEventListener('click', openSheet);
+$('#browseBtn').addEventListener('click', openSheet);
+sheetBackdrop.addEventListener('click', closeSheet);
+
+const searchBox = $('#searchBox');
+const wordList = $('#wordList');
+
+function escapeHtml(s){
+  return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+function renderList(){
+  const q = searchBox.value.trim().toLowerCase();
+  let idx = VOCAB.map((_,i)=>i);
+  if(listFilter === 'known') idx = idx.filter(i=>known.has(keyOf(VOCAB[i])));
+  if(listFilter === 'unknown') idx = idx.filter(i=>!known.has(keyOf(VOCAB[i])));
+  if(listFilter === 'mine') idx = idx.filter(i=>isCustomIndex(i));
+  if(q){
+    idx = idx.filter(i => VOCAB[i].es.toLowerCase().includes(q) || VOCAB[i].it.toLowerCase().includes(q));
+  }
+  idx.sort((a,b)=> VOCAB[a].es.localeCompare(VOCAB[b].es, 'it'));
+
+  const frag = document.createDocumentFragment();
+  const max = 300; // render cap for performance while scrolling/searching
+  idx.slice(0, max).forEach(i=>{
+    const mine = isCustomIndex(i);
+    const row = document.createElement('div');
+    row.className = 'word-row';
+    row.innerHTML = `
+      <div class="row-main">
+        <span class="known-dot" style="visibility:${known.has(keyOf(VOCAB[i]))?'visible':'hidden'}"></span>
+        <span class="es">${escapeHtml(VOCAB[i].es)}</span>
+      </div>
+      <div class="row-right">
+        ${mine ? '<span class="mine-tag">TUA</span>' : ''}
+        <span class="it">${escapeHtml(VOCAB[i].it)}</span>
+        ${mine ? '<button class="del-word" aria-label="Rimuovi">🗑</button>' : ''}
+      </div>`;
+    row.addEventListener('click', ()=>{
+      const p = deckIndices.indexOf(i);
+      if(p !== -1){
+        pos = p;
+      } else {
+        deckIndices.push(i);
+        pos = deckIndices.length - 1;
+      }
+      render();
+      closeSheet();
+    });
+    if(mine){
+      row.querySelector('.del-word').addEventListener('click', (e)=>{
+        e.stopPropagation();
+        const customIdx = i - BASE_VOCAB.length;
+        customWords.splice(customIdx, 1);
+        rebuildVocab();
+        buildDeck(currentDeckMode);
+        renderList();
+        saveLocal();
+        showToast('Parola rimossa');
+      });
+    }
+    frag.appendChild(row);
+  });
+  wordList.innerHTML = '';
+  wordList.appendChild(frag);
+  if(idx.length > max){
+    const note = document.createElement('div');
+    note.className = 'sub';
+    note.style.textAlign = 'center';
+    note.style.padding = '10px';
+    note.textContent = `+ altre ${idx.length - max} — affina la ricerca`;
+    wordList.appendChild(note);
+  } else if(idx.length === 0){
+    const note = document.createElement('div');
+    note.className = 'sub';
+    note.style.textAlign = 'center';
+    note.style.padding = '18px';
+    note.textContent = 'Nessuna parola trovata';
+    wordList.appendChild(note);
+  }
+}
+searchBox.addEventListener('input', renderList);
+document.querySelectorAll('.filter-row button').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    document.querySelectorAll('.filter-row button').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    listFilter = btn.dataset.filter;
+    renderList();
+  });
+});
+
+$('#deckAllBtn').addEventListener('click', ()=>{ buildDeck('all'); closeSheet(); showToast('Studi tutte le parole'); });
+$('#deckUnknownBtn').addEventListener('click', ()=>{ buildDeck('unknown'); closeSheet(); showToast('Studi solo quelle da ripassare'); });
+$('#resetProgressBtn').addEventListener('click', ()=>{
+  known.clear();
+  saveLocal();
+  renderList();
+  render();
+  showToast('Progressi azzerati (le tue parole restano)');
+});
+
+// ---------- Add custom word ----------
+const addEs = $('#addEs'), addIt = $('#addIt');
+function addWord(){
+  const es = addEs.value.trim();
+  const it = addIt.value.trim();
+  if(!es || !it){
+    showToast('Scrivi entrambe le parole');
+    return;
+  }
+  const k = es.toLowerCase() + '→' + it.toLowerCase();
+  if(VOCAB.some(e => keyOf(e) === k)){
+    showToast('C\'è già questa coppia di parole');
+    return;
+  }
+  customWords.push({es, it});
+  rebuildVocab();
+  buildDeck(currentDeckMode);
+  renderList();
+  saveLocal();
+  addEs.value = ''; addIt.value = '';
+  addEs.focus();
+  showToast('Parola aggiunta');
+}
+$('#addWordBtn').addEventListener('click', addWord);
+addIt.addEventListener('keydown', (e)=>{ if(e.key === 'Enter') addWord(); });
+addEs.addEventListener('keydown', (e)=>{ if(e.key === 'Enter') addIt.focus(); });
+
+// ---------- Export / Import ----------
+$('#exportBtn').addEventListener('click', ()=>{
+  const payload = {
+    app: 'azulejo-vocabolario-spagnolo',
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    known: Array.from(known),
+    custom: customWords
+  };
+  const blob = new Blob([JSON.stringify(payload, null, 2)], {type:'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  const stamp = new Date().toISOString().slice(0,10);
+  a.href = url;
+  a.download = `azulejo-progressi-${stamp}.json`;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(()=>URL.revokeObjectURL(url), 4000);
+  showToast('File esportato — salvalo su File o iCloud');
+});
+
+const importFile = $('#importFile');
+$('#importBtn').addEventListener('click', ()=> importFile.click());
+importFile.addEventListener('change', (e)=>{
+  const file = e.target.files[0];
+  if(!file) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try{
+      const data = JSON.parse(reader.result);
+      let addedCustom = 0, addedKnown = 0;
+      if(Array.isArray(data.custom)){
+        data.custom.forEach(c => {
+          if(c && typeof c.es === 'string' && typeof c.it === 'string' && c.es.trim() && c.it.trim()){
+            const k = keyOf(c);
+            if(!VOCAB.some(e => keyOf(e) === k) && !customWords.some(e => keyOf(e) === k)){
+              customWords.push({es: c.es.trim(), it: c.it.trim()});
+              addedCustom++;
+            }
+          }
+        });
+        rebuildVocab();
+      }
+      if(Array.isArray(data.known)){
+        data.known.forEach(k => {
+          if(typeof k === 'string' && !known.has(k)){ known.add(k); addedKnown++; }
+        });
+      }
+      buildDeck(currentDeckMode);
+      renderList();
+      saveLocal();
+      showToast(`Importate ${addedCustom} parole nuove, ${addedKnown} segnate come imparate`);
+    }catch(err){
+      showToast('File non valido');
+    }
+    importFile.value = '';
+  };
+  reader.readAsText(file);
+});
+
+// ---------- Init ----------
+loadLocal();
+rebuildVocab();
+buildDeck('all');
+if(storageAvailable()){
+  $('#storageStatus').textContent = 'salvataggio automatico attivo';
+  $('#storageStatus').style.color = 'var(--teal)';
+} else {
+  $('#storageStatus').textContent = 'usa Esporta/Importa per salvare';
+  $('#storageStatus').style.color = 'var(--brick)';
+}
+</script>
+</body>
+</html>
