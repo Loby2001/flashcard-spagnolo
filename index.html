@@ -90,15 +90,14 @@
 
   /* ---------- Level chips ---------- */
   .level-row{
-    display:flex; gap:6px; padding: 2px 16px 10px; overflow-x:auto;
-    -webkit-overflow-scrolling:touch; scrollbar-width:none;
+    display:flex; flex-wrap:wrap; justify-content:center; gap:8px;
+    padding: 4px 16px 14px;
   }
-  .level-row::-webkit-scrollbar{ display:none; }
   .level-row button{
     flex:none; border:1px solid var(--grout); background:var(--ink-soft);
-    color:var(--text-muted); font-family:'JetBrains Mono', monospace; font-weight:700;
-    font-size:0.72rem; letter-spacing:0.04em; padding:6px 13px; border-radius:999px;
-    cursor:pointer; transition:all .2s ease;
+    color:var(--text); font-family:'JetBrains Mono', monospace; font-weight:700;
+    font-size:0.8rem; letter-spacing:0.03em; padding:9px 17px; border-radius:999px;
+    cursor:pointer; transition:all .2s ease; min-width:44px; text-align:center;
   }
   .level-row button.active{ color:#12182B; border-color:transparent; }
   .level-row button.active[data-level="ALL"]{ background:linear-gradient(135deg,#DCD6C4,#B8B09A); }
